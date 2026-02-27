@@ -1,0 +1,39 @@
+# ScriptCare - Preprocessing Configuration
+# Edit this file to tune the preprocessing pipeline
+
+quality:
+  enabled   : true
+  min_score : 0.35        # images below this score are rejected
+
+denoise:
+  enabled : true
+  steps   :
+    - ["bilateral", {}]   # first apply bilateral filter
+
+border_removal:
+  enabled : true
+  method  : "threshold"   # 'threshold' or 'contour'
+  padding : 10
+
+skew_correction:
+  enabled : true
+  method  : "hough"       # 'hough' | 'contour' | 'projection'
+  pad     : true          # pad image after rotation (avoids cropping)
+
+enhancement:
+  enabled : true
+  method  : "clahe"       # 'clahe' | 'histogram_eq' | 'gamma' | 'unsharp_mask'
+  kwargs  :
+    clip_limit     : 2.0
+    tile_grid_size : [8, 8]
+
+thresholding:
+  enabled : false         # keep colour for object detection training
+  method  : "adaptive_gaussian"
+  kwargs  : {}
+
+normalization:
+  enabled          : true
+  target_size      : [1024, 1024]
+  resize_strategy  : "pad"    # 'pad' | 'stretch' | 'crop'
+  intensity_mode   : "uint8"  # 'uint8' | 'minmax' | 'meanstd'

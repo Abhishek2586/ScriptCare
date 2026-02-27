@@ -1,0 +1,12 @@
+# Large data files
+*.jpg
+*.jpeg
+*.png
+*.pt
+*.pth
+
+# Ignore everything in data folder
+data/*
+# Except the folder structure
+!data/**/
+!data/**/.gitkeep

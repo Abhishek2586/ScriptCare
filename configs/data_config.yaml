@@ -1,0 +1,52 @@
+# ScriptCare - Data Configuration
+# Used by Person 2 (Detection Engineer) to load the dataset
+
+dataset:
+  name    : "ScriptCare Prescription Dataset"
+  version : "1.0"
+  sources :
+    - name  : "Handwritten Medical Prescriptions Collection"
+      count : 129
+    - name  : "Doctor's Handwritten Prescription BD Dataset"
+      count : ~4683
+    - name  : "Synthetic Generated"
+      count : 5000
+
+paths:
+  train_images      : "data/train/images/"
+  train_annotations : "data/train/annotations.json"
+  val_images        : "data/val/images/"
+  val_annotations   : "data/val/annotations.json"
+  test_images       : "data/test/images/"
+  test_annotations  : "data/test/annotations.json"
+
+drug_databases:
+  drugbank : "data/raw/drugbank/drug_names.csv"
+  openfda  : "data/raw/openfda/drug_names_clean.csv"
+  merged   : "data/raw/drug_reference_db.csv"
+  top500   : "data/raw/drug_names_top500.json"
+
+classes:
+  num_classes : 7
+  names       :
+    - header
+    - doctor_info
+    - drug_line
+    - dosage_line
+    - duration_line
+    - signature
+    - instructions
+
+preprocessing:
+  target_size   : [1024, 1024]
+  normalize     : true
+  augment_train : true
+
+fda_api:
+  key      : "i0JHO7TTZmMwAHMcAIqZQLd61H8bdyQE3iVPMraP"
+  base_url : "https://api.fda.gov/"
+  endpoints:
+    labels    : "/drug/label.json"
+    ndc       : "/drug/ndc.json"
+    events    : "/drug/event.json"
+    enforce   : "/drug/enforcement.json"
