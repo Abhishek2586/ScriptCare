@@ -1,0 +1,13 @@
+path: yolo_dataset
+
+train: images/train
+val: images/val
+
+names:
+  0: header
+  1: doctor_info
+  2: patient_info
+  3: drug_line
+  4: dosage
+  5: instruction
+  6: signature 

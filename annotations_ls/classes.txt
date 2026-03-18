@@ -1,0 +1,7 @@
+doctor_info
+dosage
+drug_line
+header
+patient_info
+signature
+stamp
