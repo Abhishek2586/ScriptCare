@@ -1,0 +1,54 @@
+# ScriptCare Deployment Guide
+
+This guide provides instructions on how to deploy the ScriptCare application using Docker. This ensures that the Python dependencies, OpenCV libraries, and Node.js frontend are correctly containerized and will run consistently across environments.
+
+## Prerequisites
+- **Docker**: Install [Docker Desktop](https://www.docker.com/products/docker-desktop/) for your OS (Windows/Mac) or Docker Engine for Linux.
+- **Docker Compose**: Usually included with Docker Desktop.
+- **GPU (Optional but Recommended)**: To use NVIDIA GPUs inside Docker, you must install the NVIDIA Container Toolkit.
+
+## Deployment Steps
+
+1. **Environment Configuration**:
+   Ensure you have your JWT secret configured. The `docker-compose.yml` uses an environment variable. If you don't provide one, it will fall back to a default value for testing. You can create a `.env` file in the root directory:
+   ```env
+   SCRIPTCARE_JWT_SECRET=your-secure-random-string-here
+   ```
+
+2. **Start the Application**:
+   - **On Windows**: Double-click the `start_docker.bat` script, or run it from the command line:
+     ```cmd
+     .\start_docker.bat
+     ```
+   - **On Linux/Mac (or Windows Terminal)**:
+     ```bash
+     docker-compose up --build -d
+     ```
+
+3. **Verify the Deployment**:
+   - **Frontend**: Open a web browser and navigate to `http://localhost`. The React UI should appear.
+   - **Backend API Docs**: Navigate to `http://localhost:8000/docs` to see the FastAPI Swagger UI and ensure the backend is healthy.
+
+4. **Monitoring Logs**:
+   To view the logs of the running containers (helpful if the pipeline fails or an error occurs):
+   ```bash
+   docker-compose logs -f
+   ```
+   To view logs for a specific service:
+   ```bash
+   docker-compose logs -f backend
+   ```
+
+5. **Stopping the Application**:
+   To stop the containers without destroying the volumes (data):
+   ```bash
+   docker-compose down
+   ```
+
+## Storage Volumes
+The `docker-compose.yml` mounts several local directories into the backend container to persist data:
+- `./data` -> `/app/data` (Datasets and raw data)
+- `./results` -> `/app/results` (Database files, generated reports, and crops)
+- `./models` -> `/app/models` (YOLO and TrOCR weights)
+
+*Note: Ensure these directories exist and the container has permission to read/write them.*

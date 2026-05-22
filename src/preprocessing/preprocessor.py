@@ -224,7 +224,7 @@ class Preprocessor:
                                      "error": str(exc)})
 
             if (i + 1) % 50 == 0:
-                print(f"  Processed {i + 1}/{len(image_paths)} …")
+                print(f"  Processed {i + 1}/{len(image_paths)} ...")
 
         if save_report:
             report_path = dst_dir / "processing_report.json"
@@ -232,7 +232,7 @@ class Preprocessor:
                 json.dump({"stats": self._stats, "files": report_rows}, f, indent=2)
             print(f"Report saved to {report_path}")
 
-        print(f"\n── Processing complete ──")
+        print("\n-- Processing complete --")
         print(f"  Total   : {self._stats['total']}")
         print(f"  Accepted: {self._stats['success']}")
         print(f"  Rejected: {self._stats['rejected']}")

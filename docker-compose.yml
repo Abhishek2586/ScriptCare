@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./results:/app/results
+      - ./models:/app/models
+      - scriptcare-db:/app/results # SQLite database is typically stored here based on app.py configuration
+    environment:
+      - SCRIPTCARE_JWT_SECRET=${SCRIPTCARE_JWT_SECRET:-super-secret-key-change-in-production}
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  scriptcare-db:

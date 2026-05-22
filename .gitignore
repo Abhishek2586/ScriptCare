@@ -1,12 +1,95 @@
-# Large data files
-*.jpg
-*.jpeg
-*.png
+# ============================
+# ScriptCare — .gitignore
+# ============================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.so
+
+# --- Virtual Environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Environment Variables (NEVER commit real keys) ---
+.env
+# Use .env.example as the template
+
+# --- Database ---
+*.db
+*.sqlite3
+
+# --- Node / Frontend ---
+node_modules/
+frontend/dist/
+frontend/build/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- Model Weights (large binaries) ---
 *.pt
 *.pth
+*.onnx
+*.bin
+*.h5
 
-# Ignore everything in data folder
-data/*
-# Except the folder structure
-!data/**/
-!data/**/.gitkeep
+# --- Log & Output Files ---
+*.log
+logs/
+crash_log.txt
+error*.log
+out*.txt
+
+# --- Generated / Runtime ---
+results/uploads/
+results/crops/
+results/reports/
+results/preprocessing_examples/
+data/raw/
+data/preprocessed/
+data/synthetic/
+data/train/
+data/val/
+data/test/
+data/htr_prepared/
+data/annotations/
+data/ner/
+
+# --- Fonts (used for synthetic data gen only) ---
+fonts/
+
+# --- Training Artifacts ---
+runs/
+yolo_dataset/
+yolo_dataset_aug/
+annotations_ls/
+
+# --- Misc Dev Files ---
+*.lnk
+*.zip
+*.resolved
+scratch/
+tmp*/
+temp/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- IDE ---
+.vscode/
+.idea/
+*.suo
+*.user
