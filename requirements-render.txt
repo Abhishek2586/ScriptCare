@@ -25,6 +25,9 @@ google-generativeai>=0.4.0
 # === Image handling (lightweight) ===
 Pillow>=10.0.0
 
+# === Data processing (needed by NER pipeline/validation) ===
+pandas>=2.0.0
+
 # === NLP (lightweight — for drug name fuzzy matching) ===
 fuzzywuzzy>=0.18.0
 python-Levenshtein>=0.21.0
