@@ -4,6 +4,7 @@
 # https://render.com/docs/blueprint-spec
 # ============================================================
 
+name: scriptcare
 services:
   # ── Backend (FastAPI + Python ML Pipeline) ──────────────────
   - type: web
