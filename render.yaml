@@ -35,7 +35,6 @@ services:
   - type: web
     name: scriptcare-frontend
     runtime: static
-    plan: free
     buildCommand: cd frontend && npm install && npm run build
     staticPublishPath: frontend/dist
     headers:
