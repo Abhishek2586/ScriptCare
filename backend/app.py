@@ -28,15 +28,30 @@ from typing import Any, Dict, List, Optional
 
 # Fix for Windows PyTorch/OpenCV DLL Segfault (0xC0000005)
 # Ensure transformers and torch are loaded BEFORE ultralytics/cv2
-import torch
-import safetensors
+# These are optional — the app works without them via Gemini Vision fast path
+try:
+    import torch
+    import safetensors
+    HAS_TORCH = True
+except ImportError:
+    HAS_TORCH = False
+    logger_init_msg = "[pipeline] PyTorch not available — running in Gemini-only mode"
+
 try:
     from transformers import TrOCRProcessor, VisionEncoderDecoderModel
 except ImportError:
     pass
 
-import cv2
-import numpy as np
+try:
+    import cv2
+    HAS_CV2 = True
+except ImportError:
+    HAS_CV2 = False
+
+try:
+    import numpy as np
+except ImportError:
+    np = None
 from fastapi import Depends, FastAPI, File, Form, HTTPException, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
