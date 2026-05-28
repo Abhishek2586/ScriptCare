@@ -199,7 +199,7 @@ def _enrich_with_fastrouter(medications: List[Dict]) -> Dict[str, Any]:
         gemini_api_key = os.environ.get("GEMINI_API_KEY", "").strip()
         if gemini_api_key:
             genai.configure(api_key=gemini_api_key)
-            model = genai.GenerativeModel("gemini-1.5-flash-latest")
+            model = genai.GenerativeModel("gemini-2.5-flash")
             response = model.generate_content(prompt, generation_config=genai.GenerationConfig(temperature=0.1))
             result_json = (response.text or "").strip()
             result_json = re.sub(r"^```(?:json)?\s*|\s*```$", "", result_json, flags=re.I)
