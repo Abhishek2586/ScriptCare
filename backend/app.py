@@ -844,6 +844,7 @@ def validate_gemini_key(req: GeminiKeyRequest):
 
 
 @app.post("/api/analyze")
+@app.post("/api/analyze-detailed-inline")
 async def analyze_prescription(
     file: UploadFile = File(...),
     unavailable_drugs: str = Form(default=""),

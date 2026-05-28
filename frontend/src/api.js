@@ -40,7 +40,7 @@ export function isAuthenticated() {
 
 // ── Axios client ─────────────────────────────────────────────────────────────
 const apiClient = axios.create({
-  baseURL: '/api',
+  baseURL: import.meta.env.VITE_API_URL || '/api',
   timeout: 120_000, // 2 min — pipeline can be slow
 });
 
