@@ -1,37 +1,8 @@
-# === Core Image Processing ===
-opencv-contrib-python>=4.8.0
-numpy>=1.24.0
-Pillow>=10.0.0
-scikit-image>=0.21.0
-
-# === Data & ML Utilities ===
-pandas>=2.0.0
-scikit-learn>=1.3.0
-matplotlib>=3.7.0
-seaborn>=0.12.0
-tqdm>=4.66.0
-scipy>=1.11.0
-
-# === HTR (Handwritten Text Recognition) ===
-transformers>=4.35.0
-datasets>=2.14.0
-jiwer>=3.0.0
-Levenshtein>=0.21.0
-torch>=2.1.0
-torchvision>=0.16.0
-accelerate>=0.24.0
-sentencepiece>=0.1.99
-protobuf>=4.25.0
-
-# === Object Detection ===
-ultralytics>=8.0.0
-
-# === Training Data Augmentation ===
-albumentations>=1.3.0
-
-# === NLP & Fuzzy Matching ===
-fuzzywuzzy>=0.18.0
-python-Levenshtein>=0.21.0
+# ================================================================
+# ScriptCare — Lightweight Requirements for Render Free Tier
+# Uses Gemini Vision API path only (no local ML models)
+# For full local ML pipeline, use requirements.txt instead
+# ================================================================
 
 # === Web Backend (FastAPI) ===
 fastapi>=0.100.0
@@ -47,7 +18,16 @@ bcrypt==4.0.1
 pyyaml>=6.0
 python-dotenv>=1.0.0
 requests>=2.31.0
+
+# === Gemini Vision (primary analysis path) ===
 google-generativeai>=0.4.0
 
-# === WhatsApp Bot (Optional — needed for WhatsApp integration) ===
+# === Image handling (lightweight) ===
+Pillow>=10.0.0
+
+# === NLP (lightweight — for drug name fuzzy matching) ===
+fuzzywuzzy>=0.18.0
+python-Levenshtein>=0.21.0
+
+# === WhatsApp Bot (Optional) ===
 twilio>=8.0.0
