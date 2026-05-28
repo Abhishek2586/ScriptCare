@@ -21,6 +21,8 @@ requests>=2.31.0
 
 # === Gemini Vision (primary analysis path) ===
 google-generativeai>=0.4.0
+openai>=1.0.0
+
 
 # === Image handling (lightweight) ===
 Pillow>=10.0.0
