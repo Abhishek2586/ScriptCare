@@ -1,0 +1,53 @@
+# ============================================================
+# ScriptCare — Render Blueprint (Infrastructure as Code)
+# Deploy both backend + frontend with one click
+# https://render.com/docs/blueprint-spec
+# ============================================================
+
+services:
+  # ── Backend (FastAPI + Python ML Pipeline) ──────────────────
+  - type: web
+    name: scriptcare-backend
+    runtime: python
+    region: oregon
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn backend.app:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.9"
+      - key: NVIDIA_API_KEY
+        sync: false  # Set manually in Render dashboard
+      - key: FASTROUTER_API_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: TWILIO_ACCOUNT_SID
+        sync: false
+      - key: TWILIO_AUTH_TOKEN
+        sync: false
+      - key: TWILIO_WHATSAPP_FROM
+        value: "whatsapp:+14155238886"
+    healthCheckPath: /api/health
+    autoDeploy: true
+
+  # ── Frontend (React + Vite — Static Site) ───────────────────
+  - type: web
+    name: scriptcare-frontend
+    runtime: static
+    region: oregon
+    plan: free
+    buildCommand: cd frontend && npm install && npm run build
+    staticPublishPath: frontend/dist
+    headers:
+      - path: /*
+        name: X-Frame-Options
+        value: SAMEORIGIN
+    routes:
+      - type: rewrite
+        source: /api/*
+        destination: https://scriptcare-backend.onrender.com/api/*
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    autoDeploy: true

@@ -1,0 +1,175 @@
+{
+  "prescription_id": "6068a254",
+  "source_image": "6068a254.jpg",
+  "pipeline_status": "full_pipeline",
+  "detection_method": "opencv_fallback + vision_llm (gemini-2.5-flash)",
+  "detections": [
+    {
+      "bbox": [
+        0,
+        0,
+        1024,
+        1024
+      ],
+      "class": "text_line",
+      "confidence": 1.0,
+      "crop_path": "D:\\copy2\\1EDI SEM 4\\SCare\\ScriptCare\\results\\crops\\6068a254_crop_000_line.jpg"
+    }
+  ],
+  "recognized_text": [
+    {
+      "region_id": "full_image",
+      "class": "full_image",
+      "text": "Smile Designing | Teeth Whitening Dental Implants | General Dentistry THE WHITE TUSK @/whitetuskdental 12/10/22 Mr. Sachin Sansare 28/M Rx, after meals Tab. Augmentin 625mg 1-0-1 x 5 days Tab. Enzoflam 1-0-1 x 5 days before meals Tab. Pant D 40mg 1-0-0 x 5 days Adv: Hexigel gum paint Massage 1-0-1 x 1 week Ph: +91 8108112511 | Web: www.thewhitetusk.com | Email: info@thewhitetusk.com Amita",
+      "confidence": 1.0,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "medications": [
+    {
+      "drug": {
+        "name": "Augmentin",
+        "confidence": 0.96
+      },
+      "dosage": {
+        "amount": "625",
+        "unit": "mg",
+        "confidence": 0.96
+      },
+      "frequency": {
+        "value": "1-0-1",
+        "expanded": "1-0-1",
+        "confidence": 0.96
+      },
+      "duration": {
+        "value": "5 days",
+        "unit": "",
+        "confidence": 0.96
+      },
+      "intake_instruction": "Take Augmentin 625mg 1-0-1 for 5 days",
+      "alternatives": [
+        {
+          "name": "apigenin",
+          "similarity": 0.706,
+          "type": "name_similarity"
+        },
+        {
+          "name": "fasentin",
+          "similarity": 0.706,
+          "type": "name_similarity"
+        },
+        {
+          "name": "ametinib",
+          "similarity": 0.706,
+          "type": "name_similarity"
+        }
+      ],
+      "drug_validation": {
+        "valid": false,
+        "match_type": "none",
+        "marked_unavailable": false
+      },
+      "purpose": "",
+      "suggestion_note": "Original prescription medicine kept as-is. Alternatives are suggestions only."
+    },
+    {
+      "drug": {
+        "name": "Enzoflam",
+        "confidence": 0.96
+      },
+      "dosage": {
+        "amount": "",
+        "unit": "",
+        "confidence": 0.96
+      },
+      "frequency": {
+        "value": "1-0-1",
+        "expanded": "1-0-1",
+        "confidence": 0.96
+      },
+      "duration": {
+        "value": "5 days",
+        "unit": "",
+        "confidence": 0.96
+      },
+      "intake_instruction": "Take Enzoflam  1-0-1 for 5 days",
+      "alternatives": [
+        {
+          "name": "benzoflam gel",
+          "similarity": 0.762,
+          "type": "name_similarity"
+        },
+        {
+          "name": "enolicam",
+          "similarity": 0.75,
+          "type": "name_similarity"
+        },
+        {
+          "name": "etizolam",
+          "similarity": 0.75,
+          "type": "name_similarity"
+        }
+      ],
+      "drug_validation": {
+        "valid": false,
+        "match_type": "none",
+        "marked_unavailable": false
+      },
+      "purpose": "",
+      "suggestion_note": "Original prescription medicine kept as-is. Alternatives are suggestions only."
+    },
+    {
+      "drug": {
+        "name": "Pant D",
+        "confidence": 0.96
+      },
+      "dosage": {
+        "amount": "40",
+        "unit": "mg",
+        "confidence": 0.96
+      },
+      "frequency": {
+        "value": "1-0-0",
+        "expanded": "1-0-0",
+        "confidence": 0.96
+      },
+      "duration": {
+        "value": "5 days",
+        "unit": "",
+        "confidence": 0.96
+      },
+      "intake_instruction": "Take Pant D 40mg 1-0-0 for 5 days",
+      "alternatives": [
+        {
+          "name": "pan-d",
+          "similarity": 0.727,
+          "type": "name_similarity"
+        },
+        {
+          "name": "pantocid",
+          "similarity": 0.714,
+          "type": "name_similarity"
+        },
+        {
+          "name": "pat",
+          "similarity": 0.667,
+          "type": "name_similarity"
+        }
+      ],
+      "drug_validation": {
+        "valid": false,
+        "match_type": "none",
+        "marked_unavailable": false
+      },
+      "purpose": "",
+      "suggestion_note": "Original prescription medicine kept as-is. Alternatives are suggestions only."
+    }
+  ],
+  "patient_name": "Sachin Sansare",
+  "condition_guess": ""
+}

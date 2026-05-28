@@ -1,0 +1,250 @@
+{
+  "prescription_id": "54a1cd53",
+  "source_image": "54a1cd53.jpeg",
+  "pipeline_status": "full_pipeline",
+  "detection_method": "opencv_fallback + vision_llm (gemini-2.5-flash)",
+  "detections": [
+    {
+      "bbox": [
+        0,
+        0,
+        1024,
+        1024
+      ],
+      "class": "text_line",
+      "confidence": 1.0,
+      "crop_path": "D:\\copy2\\1EDI SEM 4\\SCare\\ScriptCare\\results\\crops\\54a1cd53_crop_000_line.jpg"
+    }
+  ],
+  "recognized_text": [
+    {
+      "region_id": "full_image",
+      "class": "full_image",
+      "text": "\u0c28\u0c42\u0c30\u0c4d \u0c39\u0c3e\u0c38\u0c4d\u0c2a\u0c3f\u0c1f\u0c32\u0c4d \u0c1c\u0c28\u0c30\u0c32\u0c4d \u0c0e\u0c2e\u0c30\u0c4d\u0c1c\u0c46\u0c28\u0c4d\u0c38\u0c40 \u0c15\u0c4d\u0c30\u0c3f\u0c1f\u0c3f\u0c15\u0c32\u0c4d \u0c15\u0c47\u0c30\u0c4d \u0c38\u0c46\u0c02\u0c1f\u0c30\u0c4d \u0c21\u0c3e\u0965 \u0c15\u0c48\u0c30\u0c2f\u0c4d\u0c2f \u0c39\u0c3e\u0c38\u0c4d\u0c2a\u0c3f\u0c1f\u0c32\u0c4d \u0c26\u0c17\u0c4d\u0c17\u0c30, \u0c17\u0c02\u0c17\u0c3e\u0c2a\u0c42\u0c30\u0c4d, \u0c15\u0c3e\u0c2e\u0c3e\u0c30\u0c46\u0c21\u0c4d\u0c21\u0c3f. \u0c38\u0c46\u0c32\u0c4d: 9121228621, 9121228623 Dr. L. RAVINDER REDDY M.B.B.S., M.D. (General Medicine) PHYSICIAN & DIABETOLOGIST Regd. 93117 \u0c21\u0c3e\u0965 \u0c2f\u0c32\u0c4d. \u0c30\u0c35\u0c40\u0c02\u0c26\u0c30\u0c4d \u0c30\u0c46\u0c21\u0c4d\u0c21\u0c3f M.B.B.S., M.D. (General Medicine) \u0c2b\u0c3f\u0c1c\u0c3f\u0c37\u0c3f\u0c2f\u0c28\u0c4d & \u0c21\u0c2f\u0c3e\u0c2c\u0c46\u0c1f\u0c3e\u0c32\u0c1c\u0c3f\u0c38\u0c4d\u0c1f\u0c4d \u0c30\u0c3f.\u0c28\u0c46\u0c02. 93117 Name Ramesh Age 40y Sex M Date 04/11/2024 Address Kamareddy Wt Not for Medico Legal Rx To Cash x smaply / Sas. [Monoflue] H/o - Sputum for [AFB] The Chest-X-ray-PA Malampati Driving Bident Day 2 times AA Lungs Resp-Dulin Budcut \u2460 T- Sinarest - 10 \u2461 T- Montor-te - 10 \u2462 T- Montor-te - 10 \u2463 T- Claram 625 - 10 \u2464 T- Harly Plus - 10 \u2465 T- Ravpol-D - 10 \u2466 Syp. Reongle-LS - 10ml for 5 days (5 \u0c30\u0c4b\u0c1c\u0c41\u0c32\u0c41) STAR MEDICAL STORES Godown Road, KAMAREDDY, Cell: 9121228621, 9121228623",
+      "confidence": 1.0,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "unavailable_drugs_input": [],
+  "medications": [
+    {
+      "drug": {
+        "name": "Sinarest",
+        "confidence": 0.96
+      },
+      "dosage": {
+        "amount": "",
+        "unit": "",
+        "confidence": 0.96
+      },
+      "frequency": {
+        "value": "",
+        "expanded": "",
+        "confidence": 0.96
+      },
+      "duration": {
+        "value": "",
+        "unit": "",
+        "confidence": 0.96
+      },
+      "intake_instruction": "Take Sinarest   for",
+      "alternatives": [
+        {
+          "name": "sinarest plus oral suspension",
+          "similarity": 0.9,
+          "type": "name_similarity"
+        },
+        {
+          "name": "sinarest ccf tablet",
+          "similarity": 0.9,
+          "type": "name_similarity"
+        },
+        {
+          "name": "sinarest od tablet",
+          "similarity": 0.9,
+          "type": "name_similarity"
+        }
+      ],
+      "drug_validation": {
+        "valid": false,
+        "match_type": "none",
+        "marked_unavailable": false
+      },
+      "purpose": "",
+      "suggestion_note": "Original prescription medicine kept as-is. Alternatives are suggestions only."
+    },
+    {
+      "drug": {
+        "name": "Montor-te",
+        "confidence": 0.96
+      },
+      "dosage": {
+        "amount": "",
+        "unit": "",
+        "confidence": 0.96
+      },
+      "frequency": {
+        "value": "",
+        "expanded": "",
+        "confidence": 0.96
+      },
+      "duration": {
+        "value": "",
+        "unit": "",
+        "confidence": 0.96
+      },
+      "intake_instruction": "Take Montor-te   for",
+      "alternatives": [],
+      "drug_validation": {
+        "valid": true,
+        "match_type": "fuzzy",
+        "marked_unavailable": false
+      },
+      "purpose": "",
+      "suggestion_note": ""
+    },
+    {
+      "drug": {
+        "name": "Claram 625",
+        "confidence": 0.96
+      },
+      "dosage": {
+        "amount": "625",
+        "unit": "",
+        "confidence": 0.96
+      },
+      "frequency": {
+        "value": "",
+        "expanded": "",
+        "confidence": 0.96
+      },
+      "duration": {
+        "value": "",
+        "unit": "",
+        "confidence": 0.96
+      },
+      "intake_instruction": "Take Claram 625 625  for",
+      "alternatives": [],
+      "drug_validation": {
+        "valid": true,
+        "match_type": "fuzzy",
+        "marked_unavailable": false
+      },
+      "purpose": "",
+      "suggestion_note": ""
+    },
+    {
+      "drug": {
+        "name": "Harly Plus",
+        "confidence": 0.96
+      },
+      "dosage": {
+        "amount": "",
+        "unit": "",
+        "confidence": 0.96
+      },
+      "frequency": {
+        "value": "",
+        "expanded": "",
+        "confidence": 0.96
+      },
+      "duration": {
+        "value": "",
+        "unit": "",
+        "confidence": 0.96
+      },
+      "intake_instruction": "Take Harly Plus   for",
+      "alternatives": [],
+      "drug_validation": {
+        "valid": true,
+        "match_type": "fuzzy",
+        "marked_unavailable": false
+      },
+      "purpose": "",
+      "suggestion_note": ""
+    },
+    {
+      "drug": {
+        "name": "Ravpol-D",
+        "confidence": 0.96
+      },
+      "dosage": {
+        "amount": "",
+        "unit": "",
+        "confidence": 0.96
+      },
+      "frequency": {
+        "value": "",
+        "expanded": "",
+        "confidence": 0.96
+      },
+      "duration": {
+        "value": "",
+        "unit": "",
+        "confidence": 0.96
+      },
+      "intake_instruction": "Take Ravpol-D   for",
+      "alternatives": [
+        {
+          "name": "l",
+          "similarity": 0.9,
+          "type": "name_similarity"
+        },
+        {
+          "name": "p",
+          "similarity": 0.9,
+          "type": "name_similarity"
+        },
+        {
+          "name": "d",
+          "similarity": 0.9,
+          "type": "name_similarity"
+        }
+      ],
+      "drug_validation": {
+        "valid": false,
+        "match_type": "none",
+        "marked_unavailable": false
+      },
+      "purpose": "",
+      "suggestion_note": "Original prescription medicine kept as-is. Alternatives are suggestions only."
+    },
+    {
+      "drug": {
+        "name": "Reongle-LS",
+        "confidence": 0.96
+      },
+      "dosage": {
+        "amount": "10",
+        "unit": "ml",
+        "confidence": 0.96
+      },
+      "frequency": {
+        "value": "",
+        "expanded": "",
+        "confidence": 0.96
+      },
+      "duration": {
+        "value": "5 days",
+        "unit": "",
+        "confidence": 0.96
+      },
+      "intake_instruction": "Take Reongle-LS 10ml  for 5 days",
+      "alternatives": [],
+      "drug_validation": {
+        "valid": true,
+        "match_type": "fuzzy",
+        "marked_unavailable": false
+      },
+      "purpose": "",
+      "suggestion_note": ""
+    }
+  ],
+  "patient_name": "Ramesh",
+  "condition_guess": ""
+}

@@ -6,13 +6,14 @@
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776ab?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.100%2B-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![React](https://img.shields.io/badge/React-18%2B-61dafb?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
-[![Vite](https://img.shields.io/badge/Vite-5%2B-646cff?style=flat-square&logo=vite&logoColor=white)](https://vitejs.dev/)
+[![React](https://img.shields.io/badge/React-19%2B-61dafb?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-8%2B-646cff?style=flat-square&logo=vite&logoColor=white)](https://vitejs.dev/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Abhishek2586/ScriptCare)
 
 **Upload a handwritten prescription → Get a structured, enriched medication report in seconds.**
 
-[Features](#-features) · [Architecture](#-architecture) · [Quick Start](#-quick-start) · [API Docs](#-api-reference) · [Contributing](#-contributing)
+[Features](#-features) · [Architecture](#-architecture) · [Quick Start](#-quick-start) · [Deployment](#-deployment) · [API Docs](#-api-reference) · [Contributing](#-contributing)
 
 </div>
 
@@ -41,6 +42,7 @@ ScriptCare is an end-to-end AI system for analysing handwritten medical prescrip
 | 🔐 **Auth System** | JWT-based user registration & login |
 | 📱 **WhatsApp Bot** | Optional Twilio WhatsApp integration |
 | 🐳 **Docker** | Full containerised deployment |
+| 🚀 **Render Deploy** | One-click cloud deployment with `render.yaml` |
 
 ---
 
@@ -98,6 +100,7 @@ ScriptCare/
 │   ├── auth.py                 # JWT authentication
 │   ├── crud.py                 # Database operations
 │   ├── database.py             # SQLAlchemy setup
+│   ├── prescriptions.db        # SQLite database (included)
 │   ├── bot_responses.py        # WhatsApp bot response builder
 │   └── whatsapp_bot.py         # Twilio WhatsApp webhook
 │
@@ -107,35 +110,34 @@ ScriptCare/
 │   │   ├── components/         # AnalysisReport, TopNav, BoundingBoxImage, etc.
 │   │   ├── api.js              # Axios API client
 │   │   └── App.jsx             # Router entry point
+│   ├── node_modules/           # Dependencies (included)
+│   ├── dist/                   # Built frontend (included)
 │   ├── package.json
 │   └── vite.config.js
 │
 ├── src/                        # Core AI/ML modules
 │   ├── htr/                    # Handwritten Text Recognition
-│   │   ├── model.py            # TrOCR model wrapper
-│   │   ├── trainer.py          # Fine-tuning trainer
-│   │   ├── inference.py        # Inference utilities
-│   │   └── dataset.py          # Dataset loaders
 │   ├── ner/                    # Named Entity Recognition
-│   │   ├── pipeline.py         # Main NER orchestrator
-│   │   ├── model.py            # NER model (BiLSTM-CRF / HuggingFace)
-│   │   ├── validation.py       # Drug name validation (RxNorm/DrugBank)
-│   │   ├── rule_based.py       # Regex & rule-based extractor
-│   │   ├── llm_extractor.py    # LLM-based extraction (Llama-3)
-│   │   ├── vision_extractor.py # Gemini Vision extractor
-│   │   ├── drug_info.py        # Drug info & alternatives
-│   │   └── offline_fallback.py # Offline NER fallback
 │   ├── preprocessing/          # Image preprocessing pipeline
 │   └── utils/                  # Shared utilities
 │
 ├── configs/                    # YAML configuration files
-│   ├── data_config.yaml
-│   └── preprocessing_config.yaml
+├── data/                       # Training data, NER databases (included)
+│   ├── ner/                    # Drug database (57MB)
+│   ├── raw/                    # Raw prescription images
+│   ├── preprocessed/           # Preprocessed images
+│   ├── train/ / val/ / test/   # ML training splits
+│   └── synthetic/              # Synthetic data
 │
-├── Report/                     # Academic EDI-2 LaTeX report
+├── models/                     # YOLO model weights (place best.pt here)
+├── results/                    # Runtime outputs (uploads, crops, reports)
 │
-├── .env.example                # ← Copy to .env and fill in API keys
+├── .env                        # Environment variables (API keys)
+├── .env.example                # Template for .env
 ├── requirements.txt            # Python dependencies
+├── render.yaml                 # Render deployment blueprint
+├── Procfile                    # Process file for cloud deployment
+├── runtime.txt                 # Python version specifier
 ├── docker-compose.yml          # Docker orchestration
 ├── Dockerfile.backend          # Backend container
 ├── Dockerfile.frontend         # Frontend container
@@ -157,7 +159,7 @@ ScriptCare/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/ScriptCare.git
+git clone https://github.com/Abhishek2586/ScriptCare.git
 cd ScriptCare
 ```
 
@@ -191,6 +193,8 @@ cd frontend
 npm install
 cd ..
 ```
+
+> **Note:** `node_modules` is included in this repo for completeness, but you may need to run `npm install` on a different OS since native binaries are platform-specific.
 
 ### 5. Run the Application
 
@@ -240,7 +244,39 @@ TWILIO_WHATSAPP_FROM=whatsapp:+14155238886
 
 ---
 
-## 🐳 Docker Deployment
+## ☁️ Deployment
+
+### Render (Recommended — Free Tier)
+
+This project includes a `render.yaml` blueprint for one-click deployment:
+
+#### Option 1: One-Click Deploy
+1. Push this repo to your GitHub
+2. Go to [Render Dashboard](https://dashboard.render.com)
+3. Click **New → Blueprint** and connect your GitHub repo
+4. Render auto-detects `render.yaml` and creates both services
+5. Set your environment variables (API keys) in the Render dashboard
+
+#### Option 2: Manual Render Setup
+
+**Backend (Web Service):**
+| Setting | Value |
+|---|---|
+| Runtime | Python |
+| Build Command | `pip install -r requirements.txt` |
+| Start Command | `uvicorn backend.app:app --host 0.0.0.0 --port $PORT` |
+| Plan | Free / Starter |
+
+**Frontend (Static Site):**
+| Setting | Value |
+|---|---|
+| Build Command | `cd frontend && npm install && npm run build` |
+| Publish Directory | `frontend/dist` |
+| Rewrite Rule | `/*` → `/index.html` |
+
+> **Important:** Set a rewrite/proxy rule for `/api/*` → `https://your-backend.onrender.com/api/*` on the frontend static site, so API calls reach the backend.
+
+### Docker Deployment
 
 ```bash
 # Build and start both services
@@ -259,6 +295,14 @@ docker-compose down
 
 See [DEPLOYMENT.md](DEPLOYMENT.md) for full instructions including GPU support.
 
+### Other Platforms
+
+The project is also compatible with:
+- **Railway** — Auto-detects `Procfile` and `runtime.txt`
+- **Heroku** — Uses `Procfile` and `runtime.txt`
+- **Fly.io** — Use the `Dockerfile.backend`
+- **Vercel** — Frontend only (static site from `frontend/dist`)
+
 ---
 
 ## 📡 API Reference
@@ -268,11 +312,14 @@ See [DEPLOYMENT.md](DEPLOYMENT.md) for full instructions including GPU support.
 | `POST` | `/api/register` | Register a new user |
 | `POST` | `/api/token` | Login & get JWT |
 | `POST` | `/api/analyze` | Upload prescription image for analysis |
+| `POST` | `/api/analyze-detailed-inline` | Upload + full detailed analysis in one call |
+| `GET` | `/api/analyze-detailed/{id}` | Get detailed analysis for saved prescription |
 | `GET` | `/api/prescriptions` | List all user prescriptions |
 | `GET` | `/api/prescriptions/{id}` | Get single prescription result |
 | `DELETE` | `/api/prescriptions/{id}` | Delete a prescription |
 | `GET` | `/api/report/{id}` | Download PDF report |
 | `GET` | `/api/health` | Backend health check |
+| `GET` | `/api/whatsapp/status` | WhatsApp bot status |
 
 Full interactive docs available at `http://127.0.0.1:8000/docs` when the backend is running.
 
@@ -288,14 +335,27 @@ Full interactive docs available at `http://127.0.0.1:8000/docs` when the backend
 | `gemini-1.5-flash` / `gemini-2.0-flash` | Vision-based extraction | Google AI |
 | `meta/llama-3-70b` | LLM enrichment fallback | NVIDIA API |
 
-> **Note**: YOLO weights (`best.pt`) and fine-tuned TrOCR model files are not included in this repository (they exceed GitHub's file size limits). See the [model download instructions](#model-weights) below.
+> **Note**: YOLO weights (`best.pt`) should be placed at `models/best.pt`. TrOCR models are auto-downloaded from HuggingFace on first run.
 
-### Model Weights
+---
 
-Large model files are excluded from the repo via `.gitignore`. To use them:
+## 📦 What's Included in This Repo
 
-1. **YOLO weights**: Place your trained `best.pt` at `models/best.pt` inside the project root.
-2. **Fine-tuned TrOCR**: Either let the app auto-download from HuggingFace on first run, or place local weights at `results/htr/best_model/`.
+This repository includes **everything** needed to run ScriptCare:
+
+| Component | Size | Included? |
+|---|---|---|
+| Source code (backend, frontend, ML pipeline) | ~40 MB | ✅ Yes |
+| `node_modules/` (frontend dependencies) | ~134 MB | ✅ Yes |
+| `frontend/dist/` (pre-built frontend) | ~0.4 MB | ✅ Yes |
+| `data/` (training data, drug databases) | ~1.3 GB | ✅ Yes |
+| `backend/prescriptions.db` (SQLite database) | ~0.1 MB | ✅ Yes |
+| `.env` (environment variables / API keys) | <1 KB | ✅ Yes |
+| `__pycache__/` (Python bytecode cache) | ~0.1 MB | ✅ Yes |
+| `results/` (runtime output directories) | ~7.5 MB | ✅ Yes |
+| `venv/` (Python virtual environment) | ~1.8 GB | ❌ No* |
+
+> \*`venv/` is excluded because it contains 2 binary files that exceed GitHub's 100MB per-file hard limit (`torch_cpu.dll` at 293MB, `_polars_runtime.pyd` at 174MB). Recreate it with `python -m venv venv && pip install -r requirements.txt`.
 
 ---
 
@@ -309,9 +369,10 @@ Large model files are excluded from the repo via `.gitignore`. To use them:
 - [OpenCV](https://opencv.org/), [ReportLab](https://www.reportlab.com/), [PyJWT](https://pyjwt.readthedocs.io/)
 
 **Frontend**
-- [React 18](https://react.dev/) + [Vite](https://vitejs.dev/)
+- [React 19](https://react.dev/) + [Vite 8](https://vitejs.dev/)
 - [TailwindCSS](https://tailwindcss.com/)
 - [Axios](https://axios-http.com/)
+- [Framer Motion](https://www.framer.com/motion/)
 
 **AI/ML**
 - HuggingFace Transformers, PyTorch

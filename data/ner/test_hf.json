@@ -1,0 +1,2163 @@
+[
+  {
+    "tokens": [
+      "Patch",
+      "Fluoxetine",
+      "10mg",
+      "PRN"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4
+    ],
+    "text": "Patch Fluoxetine 10mg PRN"
+  },
+  {
+    "tokens": [
+      "Spray",
+      "Amlodipine",
+      "650mg",
+      "BD",
+      "for",
+      "1",
+      "week"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Spray Amlodipine 650mg BD for 1 week"
+  },
+  {
+    "tokens": [
+      "Tab",
+      "Atorvastatin",
+      "100ml",
+      "STAT",
+      "after",
+      "food",
+      "for",
+      "3",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      12,
+      8,
+      12,
+      6,
+      7
+    ],
+    "text": "Tab Atorvastatin 100ml STAT after food for 3 days"
+  },
+  {
+    "tokens": [
+      "Patch",
+      "Insulin",
+      "500mg",
+      "QHS",
+      "after",
+      "food",
+      "for",
+      "10",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      10,
+      4,
+      12,
+      8,
+      12,
+      6,
+      7
+    ],
+    "text": "Patch Insulin 500mg QHS after food for 10 days"
+  },
+  {
+    "tokens": [
+      "Spray",
+      "Fluoxetine",
+      "5mg",
+      "QHS",
+      "for",
+      "30",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Spray Fluoxetine 5mg QHS for 30 days"
+  },
+  {
+    "tokens": [
+      "Patch",
+      "Gabapentin",
+      "20IU",
+      "three",
+      "times",
+      "daily",
+      "for",
+      "10",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      12,
+      12,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Patch Gabapentin 20IU three times daily for 10 days"
+  },
+  {
+    "tokens": [
+      "Syp",
+      "Gabapentin",
+      "5mg",
+      "STAT"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4
+    ],
+    "text": "Syp Gabapentin 5mg STAT"
+  },
+  {
+    "tokens": [
+      "Syp",
+      "Amlodipine",
+      "5mg",
+      "STAT",
+      "TOP",
+      "for",
+      "30",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      8,
+      12,
+      6,
+      7
+    ],
+    "text": "Syp Amlodipine 5mg STAT TOP for 30 days"
+  },
+  {
+    "tokens": [
+      "Patch",
+      "Gabapentin",
+      "10IU",
+      "three",
+      "times",
+      "daily"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      12,
+      12,
+      4
+    ],
+    "text": "Patch Gabapentin 10IU three times daily"
+  },
+  {
+    "tokens": [
+      "Drops",
+      "Lisinopril",
+      "10mg",
+      "OD",
+      "IM"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      8
+    ],
+    "text": "Drops Lisinopril 10mg OD IM"
+  },
+  {
+    "tokens": [
+      "Spray",
+      "Omeprazole",
+      "5mg",
+      "once",
+      "daily"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      12,
+      4
+    ],
+    "text": "Spray Omeprazole 5mg once daily"
+  },
+  {
+    "tokens": [
+      "Oint",
+      "Omeprazole",
+      "10mg",
+      "PRN",
+      "TOP",
+      "for",
+      "10",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      8,
+      12,
+      6,
+      7
+    ],
+    "text": "Oint Omeprazole 10mg PRN TOP for 10 days"
+  },
+  {
+    "tokens": [
+      "Oint",
+      "Ibuprofen",
+      "250mg",
+      "three",
+      "times",
+      "daily",
+      "SC"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      12,
+      12,
+      4,
+      8
+    ],
+    "text": "Oint Ibuprofen 250mg three times daily SC"
+  },
+  {
+    "tokens": [
+      "Patch",
+      "Insulin",
+      "250mg",
+      "twice",
+      "daily",
+      "for",
+      "10",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      10,
+      12,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Patch Insulin 250mg twice daily for 10 days"
+  },
+  {
+    "tokens": [
+      "Tab",
+      "Omeprazole",
+      "100ml",
+      "three",
+      "times",
+      "daily",
+      "TOP"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      12,
+      12,
+      4,
+      8
+    ],
+    "text": "Tab Omeprazole 100ml three times daily TOP"
+  },
+  {
+    "tokens": [
+      "Syp",
+      "Amlodipine",
+      "250mg",
+      "once",
+      "daily",
+      "for",
+      "2",
+      "weeks"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      12,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Syp Amlodipine 250mg once daily for 2 weeks"
+  },
+  {
+    "tokens": [
+      "Inj",
+      "Lisinopril",
+      "20IU",
+      "BD",
+      "IV",
+      "for",
+      "14",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      8,
+      12,
+      6,
+      7
+    ],
+    "text": "Inj Lisinopril 20IU BD IV for 14 days"
+  },
+  {
+    "tokens": [
+      "Oint",
+      "Lisinopril",
+      "20IU",
+      "STAT",
+      "with",
+      "water",
+      "for",
+      "30",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      12,
+      12,
+      12,
+      6,
+      7
+    ],
+    "text": "Oint Lisinopril 20IU STAT with water for 30 days"
+  },
+  {
+    "tokens": [
+      "Oint",
+      "Fluoxetine",
+      "20IU",
+      "TID"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4
+    ],
+    "text": "Oint Fluoxetine 20IU TID"
+  },
+  {
+    "tokens": [
+      "Inj",
+      "Amlodipine",
+      "5mg",
+      "TID",
+      "for",
+      "14",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Inj Amlodipine 5mg TID for 14 days"
+  },
+  {
+    "tokens": [
+      "Inj",
+      "Omeprazole",
+      "20IU",
+      "PRN",
+      "PO",
+      "for",
+      "2",
+      "weeks"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      8,
+      12,
+      6,
+      7
+    ],
+    "text": "Inj Omeprazole 20IU PRN PO for 2 weeks"
+  },
+  {
+    "tokens": [
+      "Patch",
+      "Metformin",
+      "100ml",
+      "three",
+      "times",
+      "daily"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      10,
+      12,
+      12,
+      4
+    ],
+    "text": "Patch Metformin 100ml three times daily"
+  },
+  {
+    "tokens": [
+      "Drops",
+      "Simvastatin",
+      "10mg",
+      "once",
+      "daily",
+      "with",
+      "water"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      12,
+      4,
+      12,
+      12
+    ],
+    "text": "Drops Simvastatin 10mg once daily with water"
+  },
+  {
+    "tokens": [
+      "Oint",
+      "Amoxicillin",
+      "5mg",
+      "twice",
+      "daily",
+      "for",
+      "14",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      10,
+      12,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Oint Amoxicillin 5mg twice daily for 14 days"
+  },
+  {
+    "tokens": [
+      "Tab",
+      "Losartan",
+      "10IU",
+      "once",
+      "daily",
+      "PO"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      12,
+      4,
+      8
+    ],
+    "text": "Tab Losartan 10IU once daily PO"
+  },
+  {
+    "tokens": [
+      "Inj",
+      "Insulin",
+      "20IU",
+      "QID",
+      "for",
+      "10",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      10,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Inj Insulin 20IU QID for 10 days"
+  },
+  {
+    "tokens": [
+      "Tab",
+      "Paracetamol",
+      "500mg",
+      "OD",
+      "for",
+      "3",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      10,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Tab Paracetamol 500mg OD for 3 days"
+  },
+  {
+    "tokens": [
+      "Drops",
+      "Amlodipine",
+      "250mg",
+      "QID",
+      "for",
+      "14",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Drops Amlodipine 250mg QID for 14 days"
+  },
+  {
+    "tokens": [
+      "Oint",
+      "Ibuprofen",
+      "650mg",
+      "once",
+      "daily",
+      "for",
+      "5",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      12,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Oint Ibuprofen 650mg once daily for 5 days"
+  },
+  {
+    "tokens": [
+      "Oint",
+      "Lisinopril",
+      "10IU",
+      "PRN",
+      "for",
+      "2",
+      "weeks"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Oint Lisinopril 10IU PRN for 2 weeks"
+  },
+  {
+    "tokens": [
+      "Oint",
+      "Insulin",
+      "1000mg",
+      "BD",
+      "for",
+      "30",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      10,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Oint Insulin 1000mg BD for 30 days"
+  },
+  {
+    "tokens": [
+      "Cap",
+      "Omeprazole",
+      "20IU",
+      "QID",
+      "with",
+      "water",
+      "for",
+      "1",
+      "week"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      12,
+      12,
+      12,
+      6,
+      7
+    ],
+    "text": "Cap Omeprazole 20IU QID with water for 1 week"
+  },
+  {
+    "tokens": [
+      "Spray",
+      "Ibuprofen",
+      "650mg",
+      "once",
+      "daily"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      12,
+      4
+    ],
+    "text": "Spray Ibuprofen 650mg once daily"
+  },
+  {
+    "tokens": [
+      "Syp",
+      "Omeprazole",
+      "500mg",
+      "OD",
+      "PO"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      8
+    ],
+    "text": "Syp Omeprazole 500mg OD PO"
+  },
+  {
+    "tokens": [
+      "Oint",
+      "Ibuprofen",
+      "100ml",
+      "once",
+      "daily",
+      "for",
+      "5",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      12,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Oint Ibuprofen 100ml once daily for 5 days"
+  },
+  {
+    "tokens": [
+      "Tab",
+      "Omeprazole",
+      "500mg",
+      "twice",
+      "daily",
+      "with",
+      "water",
+      "for",
+      "30",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      12,
+      4,
+      12,
+      12,
+      12,
+      6,
+      7
+    ],
+    "text": "Tab Omeprazole 500mg twice daily with water for 30 days"
+  },
+  {
+    "tokens": [
+      "Tab",
+      "Paracetamol",
+      "100ml",
+      "PRN",
+      "INH",
+      "for",
+      "5",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      10,
+      4,
+      8,
+      12,
+      6,
+      7
+    ],
+    "text": "Tab Paracetamol 100ml PRN INH for 5 days"
+  },
+  {
+    "tokens": [
+      "Cap",
+      "Simvastatin",
+      "10mg",
+      "QID",
+      "for",
+      "5",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Cap Simvastatin 10mg QID for 5 days"
+  },
+  {
+    "tokens": [
+      "Syp",
+      "Ascorbic",
+      "Acid",
+      "200ml",
+      "QID",
+      "for",
+      "30",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      12,
+      10,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Syp Ascorbic Acid 200ml QID for 30 days"
+  },
+  {
+    "tokens": [
+      "Tab",
+      "Amoxicillin",
+      "200ml",
+      "BD",
+      "for",
+      "10",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      10,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Tab Amoxicillin 200ml BD for 10 days"
+  },
+  {
+    "tokens": [
+      "Inj",
+      "Amlodipine",
+      "10mg",
+      "three",
+      "times",
+      "daily",
+      "for",
+      "7",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      12,
+      12,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Inj Amlodipine 10mg three times daily for 7 days"
+  },
+  {
+    "tokens": [
+      "Spray",
+      "Lisinopril",
+      "200ml",
+      "twice",
+      "daily"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      12,
+      4
+    ],
+    "text": "Spray Lisinopril 200ml twice daily"
+  },
+  {
+    "tokens": [
+      "Drops",
+      "Ascorbic",
+      "Acid",
+      "100ml",
+      "three",
+      "times",
+      "daily",
+      "INH",
+      "for",
+      "14",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      12,
+      10,
+      12,
+      12,
+      4,
+      8,
+      12,
+      6,
+      7
+    ],
+    "text": "Drops Ascorbic Acid 100ml three times daily INH for 14 days"
+  },
+  {
+    "tokens": [
+      "Spray",
+      "Amoxicillin",
+      "10IU",
+      "STAT",
+      "TOP",
+      "for",
+      "1",
+      "week"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      10,
+      4,
+      8,
+      12,
+      6,
+      7
+    ],
+    "text": "Spray Amoxicillin 10IU STAT TOP for 1 week"
+  },
+  {
+    "tokens": [
+      "Oint",
+      "Omeprazole",
+      "100ml",
+      "BD",
+      "with",
+      "water",
+      "for",
+      "14",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      12,
+      12,
+      12,
+      6,
+      7
+    ],
+    "text": "Oint Omeprazole 100ml BD with water for 14 days"
+  },
+  {
+    "tokens": [
+      "Inj",
+      "Amoxicillin",
+      "650mg",
+      "PRN",
+      "TOP",
+      "for",
+      "30",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      10,
+      4,
+      8,
+      12,
+      6,
+      7
+    ],
+    "text": "Inj Amoxicillin 650mg PRN TOP for 30 days"
+  },
+  {
+    "tokens": [
+      "Spray",
+      "Simvastatin",
+      "10IU",
+      "BD",
+      "IV",
+      "for",
+      "2",
+      "weeks"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      8,
+      12,
+      6,
+      7
+    ],
+    "text": "Spray Simvastatin 10IU BD IV for 2 weeks"
+  },
+  {
+    "tokens": [
+      "Inj",
+      "Amlodipine",
+      "250mg",
+      "QID",
+      "IM",
+      "for",
+      "2",
+      "weeks"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      8,
+      12,
+      6,
+      7
+    ],
+    "text": "Inj Amlodipine 250mg QID IM for 2 weeks"
+  },
+  {
+    "tokens": [
+      "Tab",
+      "Omeprazole",
+      "100ml",
+      "three",
+      "times",
+      "daily",
+      "TOP",
+      "for",
+      "14",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      12,
+      12,
+      4,
+      8,
+      12,
+      6,
+      7
+    ],
+    "text": "Tab Omeprazole 100ml three times daily TOP for 14 days"
+  },
+  {
+    "tokens": [
+      "Tab",
+      "Omeprazole",
+      "200ml",
+      "BD",
+      "for",
+      "2",
+      "weeks"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Tab Omeprazole 200ml BD for 2 weeks"
+  },
+  {
+    "tokens": [
+      "Oint",
+      "Fluoxetine",
+      "500mg",
+      "once",
+      "daily",
+      "IV",
+      "for",
+      "30",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      12,
+      4,
+      8,
+      12,
+      6,
+      7
+    ],
+    "text": "Oint Fluoxetine 500mg once daily IV for 30 days"
+  },
+  {
+    "tokens": [
+      "Spray",
+      "Metformin",
+      "100ml",
+      "QID"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      10,
+      4
+    ],
+    "text": "Spray Metformin 100ml QID"
+  },
+  {
+    "tokens": [
+      "Drops",
+      "Losartan",
+      "10mg",
+      "QHS",
+      "after",
+      "food"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      12,
+      8
+    ],
+    "text": "Drops Losartan 10mg QHS after food"
+  },
+  {
+    "tokens": [
+      "Drops",
+      "Ascorbic",
+      "Acid",
+      "100ml",
+      "PRN",
+      "with",
+      "water",
+      "for",
+      "7",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      12,
+      10,
+      4,
+      12,
+      12,
+      12,
+      6,
+      7
+    ],
+    "text": "Drops Ascorbic Acid 100ml PRN with water for 7 days"
+  },
+  {
+    "tokens": [
+      "Oint",
+      "Simvastatin",
+      "5mg",
+      "PRN",
+      "for",
+      "14",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Oint Simvastatin 5mg PRN for 14 days"
+  },
+  {
+    "tokens": [
+      "Tab",
+      "Ibuprofen",
+      "10mg",
+      "OD"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4
+    ],
+    "text": "Tab Ibuprofen 10mg OD"
+  },
+  {
+    "tokens": [
+      "Cap",
+      "Sertraline",
+      "200ml",
+      "BD",
+      "for",
+      "10",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Cap Sertraline 200ml BD for 10 days"
+  },
+  {
+    "tokens": [
+      "Drops",
+      "Metformin",
+      "20IU",
+      "three",
+      "times",
+      "daily",
+      "SC",
+      "for",
+      "1",
+      "week"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      10,
+      12,
+      12,
+      4,
+      8,
+      12,
+      6,
+      7
+    ],
+    "text": "Drops Metformin 20IU three times daily SC for 1 week"
+  },
+  {
+    "tokens": [
+      "Patch",
+      "Amlodipine",
+      "5mg",
+      "OD",
+      "INH",
+      "for",
+      "10",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      8,
+      12,
+      6,
+      7
+    ],
+    "text": "Patch Amlodipine 5mg OD INH for 10 days"
+  },
+  {
+    "tokens": [
+      "Syp",
+      "Atorvastatin",
+      "200ml",
+      "BD",
+      "after",
+      "food"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      12,
+      8
+    ],
+    "text": "Syp Atorvastatin 200ml BD after food"
+  },
+  {
+    "tokens": [
+      "Oint",
+      "Ascorbic",
+      "Acid",
+      "500mg",
+      "QID",
+      "for",
+      "5",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      12,
+      10,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Oint Ascorbic Acid 500mg QID for 5 days"
+  },
+  {
+    "tokens": [
+      "Spray",
+      "Losartan",
+      "100ml",
+      "BD",
+      "after",
+      "food",
+      "for",
+      "2",
+      "weeks"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      12,
+      8,
+      12,
+      6,
+      7
+    ],
+    "text": "Spray Losartan 100ml BD after food for 2 weeks"
+  },
+  {
+    "tokens": [
+      "Drops",
+      "Atorvastatin",
+      "20IU",
+      "BD"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4
+    ],
+    "text": "Drops Atorvastatin 20IU BD"
+  },
+  {
+    "tokens": [
+      "Inj",
+      "Metformin",
+      "500mg",
+      "OD"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      10,
+      4
+    ],
+    "text": "Inj Metformin 500mg OD"
+  },
+  {
+    "tokens": [
+      "Tab",
+      "Metformin",
+      "100ml",
+      "twice",
+      "daily"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      10,
+      12,
+      4
+    ],
+    "text": "Tab Metformin 100ml twice daily"
+  },
+  {
+    "tokens": [
+      "Cap",
+      "Paracetamol",
+      "650mg",
+      "BD",
+      "TOP"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      10,
+      4,
+      8
+    ],
+    "text": "Cap Paracetamol 650mg BD TOP"
+  },
+  {
+    "tokens": [
+      "Patch",
+      "Ibuprofen",
+      "1000mg",
+      "QHS"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4
+    ],
+    "text": "Patch Ibuprofen 1000mg QHS"
+  },
+  {
+    "tokens": [
+      "Patch",
+      "Amlodipine",
+      "1000mg",
+      "TID",
+      "SC"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      8
+    ],
+    "text": "Patch Amlodipine 1000mg TID SC"
+  },
+  {
+    "tokens": [
+      "Syp",
+      "Metformin",
+      "250mg",
+      "three",
+      "times",
+      "daily",
+      "before",
+      "meals",
+      "for",
+      "3",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      10,
+      12,
+      12,
+      4,
+      12,
+      8,
+      12,
+      6,
+      7
+    ],
+    "text": "Syp Metformin 250mg three times daily before meals for 3 days"
+  },
+  {
+    "tokens": [
+      "Spray",
+      "Fluoxetine",
+      "5mg",
+      "QHS",
+      "SC",
+      "for",
+      "3",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      8,
+      12,
+      6,
+      7
+    ],
+    "text": "Spray Fluoxetine 5mg QHS SC for 3 days"
+  },
+  {
+    "tokens": [
+      "Tab",
+      "Ascorbic",
+      "Acid",
+      "250mg",
+      "once",
+      "daily",
+      "after",
+      "food",
+      "for",
+      "14",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      12,
+      10,
+      12,
+      4,
+      12,
+      8,
+      12,
+      6,
+      7
+    ],
+    "text": "Tab Ascorbic Acid 250mg once daily after food for 14 days"
+  },
+  {
+    "tokens": [
+      "Patch",
+      "Amoxicillin",
+      "250mg",
+      "PRN",
+      "PO"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      10,
+      4,
+      8
+    ],
+    "text": "Patch Amoxicillin 250mg PRN PO"
+  },
+  {
+    "tokens": [
+      "Syp",
+      "Ascorbic",
+      "Acid",
+      "100ml",
+      "QID",
+      "for",
+      "3",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      12,
+      10,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Syp Ascorbic Acid 100ml QID for 3 days"
+  },
+  {
+    "tokens": [
+      "Cap",
+      "Losartan",
+      "10mg",
+      "twice",
+      "daily",
+      "INH",
+      "for",
+      "3",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      12,
+      4,
+      8,
+      12,
+      6,
+      7
+    ],
+    "text": "Cap Losartan 10mg twice daily INH for 3 days"
+  },
+  {
+    "tokens": [
+      "Inj",
+      "Amlodipine",
+      "650mg",
+      "QID",
+      "after",
+      "food",
+      "for",
+      "10",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      12,
+      8,
+      12,
+      6,
+      7
+    ],
+    "text": "Inj Amlodipine 650mg QID after food for 10 days"
+  },
+  {
+    "tokens": [
+      "Spray",
+      "Amlodipine",
+      "500mg",
+      "STAT",
+      "after",
+      "food",
+      "for",
+      "1",
+      "week"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      12,
+      8,
+      12,
+      6,
+      7
+    ],
+    "text": "Spray Amlodipine 500mg STAT after food for 1 week"
+  },
+  {
+    "tokens": [
+      "Patch",
+      "Lisinopril",
+      "650mg",
+      "QID",
+      "for",
+      "5",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Patch Lisinopril 650mg QID for 5 days"
+  },
+  {
+    "tokens": [
+      "Tab",
+      "Atorvastatin",
+      "650mg",
+      "three",
+      "times",
+      "daily",
+      "IV"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      12,
+      12,
+      4,
+      8
+    ],
+    "text": "Tab Atorvastatin 650mg three times daily IV"
+  },
+  {
+    "tokens": [
+      "Inj",
+      "Insulin",
+      "1000mg",
+      "once",
+      "daily",
+      "for",
+      "10",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      10,
+      12,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Inj Insulin 1000mg once daily for 10 days"
+  },
+  {
+    "tokens": [
+      "Oint",
+      "Paracetamol",
+      "200ml",
+      "three",
+      "times",
+      "daily",
+      "for",
+      "30",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      10,
+      12,
+      12,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Oint Paracetamol 200ml three times daily for 30 days"
+  },
+  {
+    "tokens": [
+      "Drops",
+      "Sertraline",
+      "200ml",
+      "twice",
+      "daily",
+      "IM",
+      "for",
+      "5",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      12,
+      4,
+      8,
+      12,
+      6,
+      7
+    ],
+    "text": "Drops Sertraline 200ml twice daily IM for 5 days"
+  },
+  {
+    "tokens": [
+      "Syp",
+      "Ascorbic",
+      "Acid",
+      "100ml",
+      "OD",
+      "morning"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      1,
+      10,
+      4,
+      4
+    ],
+    "text": "Syp Ascorbic Acid 100ml OD morning"
+  },
+  {
+    "tokens": [
+      "Oint",
+      "Amoxicillin",
+      "10IU",
+      "OD",
+      "TOP",
+      "for",
+      "1",
+      "week"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      10,
+      4,
+      8,
+      12,
+      6,
+      7
+    ],
+    "text": "Oint Amoxicillin 10IU OD TOP for 1 week"
+  },
+  {
+    "tokens": [
+      "Patch",
+      "Sertraline",
+      "250mg",
+      "once",
+      "daily",
+      "after",
+      "food"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      12,
+      4,
+      12,
+      8
+    ],
+    "text": "Patch Sertraline 250mg once daily after food"
+  },
+  {
+    "tokens": [
+      "Inj",
+      "Simvastatin",
+      "1000mg",
+      "QHS",
+      "IM"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      8
+    ],
+    "text": "Inj Simvastatin 1000mg QHS IM"
+  },
+  {
+    "tokens": [
+      "Oint",
+      "Paracetamol",
+      "500mg",
+      "OD"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      10,
+      4
+    ],
+    "text": "Oint Paracetamol 500mg OD"
+  },
+  {
+    "tokens": [
+      "Syp",
+      "Metformin",
+      "200ml",
+      "QID",
+      "for",
+      "14",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      10,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Syp Metformin 200ml QID for 14 days"
+  },
+  {
+    "tokens": [
+      "Inj",
+      "Insulin",
+      "20IU",
+      "QHS",
+      "for",
+      "5",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      10,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Inj Insulin 20IU QHS for 5 days"
+  },
+  {
+    "tokens": [
+      "Inj",
+      "Simvastatin",
+      "650mg",
+      "QID",
+      "TOP",
+      "for",
+      "3",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      8,
+      12,
+      6,
+      7
+    ],
+    "text": "Inj Simvastatin 650mg QID TOP for 3 days"
+  },
+  {
+    "tokens": [
+      "Tab",
+      "Ibuprofen",
+      "10IU",
+      "BD",
+      "for",
+      "10",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Tab Ibuprofen 10IU BD for 10 days"
+  },
+  {
+    "tokens": [
+      "Syp",
+      "Sertraline",
+      "5mg",
+      "twice",
+      "daily"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      12,
+      4
+    ],
+    "text": "Syp Sertraline 5mg twice daily"
+  },
+  {
+    "tokens": [
+      "Cap",
+      "Paracetamol",
+      "5mg",
+      "BD",
+      "for",
+      "5",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      10,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Cap Paracetamol 5mg BD for 5 days"
+  },
+  {
+    "tokens": [
+      "Tab",
+      "Ibuprofen",
+      "650mg",
+      "BD",
+      "for",
+      "2",
+      "weeks"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Tab Ibuprofen 650mg BD for 2 weeks"
+  },
+  {
+    "tokens": [
+      "Inj",
+      "Paracetamol",
+      "10mg",
+      "TID",
+      "for",
+      "1",
+      "week"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      10,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Inj Paracetamol 10mg TID for 1 week"
+  },
+  {
+    "tokens": [
+      "Drops",
+      "Amlodipine",
+      "500mg",
+      "three",
+      "times",
+      "daily",
+      "IM",
+      "for",
+      "2",
+      "weeks"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      12,
+      12,
+      4,
+      8,
+      12,
+      6,
+      7
+    ],
+    "text": "Drops Amlodipine 500mg three times daily IM for 2 weeks"
+  },
+  {
+    "tokens": [
+      "Spray",
+      "Amlodipine",
+      "5mg",
+      "once",
+      "daily",
+      "with",
+      "water",
+      "for",
+      "14",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      12,
+      4,
+      12,
+      12,
+      12,
+      6,
+      7
+    ],
+    "text": "Spray Amlodipine 5mg once daily with water for 14 days"
+  },
+  {
+    "tokens": [
+      "Spray",
+      "Sertraline",
+      "650mg",
+      "OD"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4
+    ],
+    "text": "Spray Sertraline 650mg OD"
+  },
+  {
+    "tokens": [
+      "Inj",
+      "Atorvastatin",
+      "250mg",
+      "BD",
+      "IM"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4,
+      8
+    ],
+    "text": "Inj Atorvastatin 250mg BD IM"
+  },
+  {
+    "tokens": [
+      "Tab",
+      "Atorvastatin",
+      "200ml",
+      "OD"
+    ],
+    "ner_tags": [
+      12,
+      12,
+      10,
+      4
+    ],
+    "text": "Tab Atorvastatin 200ml OD"
+  },
+  {
+    "tokens": [
+      "Oint",
+      "Insulin",
+      "5mg",
+      "once",
+      "daily",
+      "for",
+      "30",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      10,
+      12,
+      4,
+      12,
+      6,
+      7
+    ],
+    "text": "Oint Insulin 5mg once daily for 30 days"
+  },
+  {
+    "tokens": [
+      "Cap",
+      "Paracetamol",
+      "10IU",
+      "once",
+      "daily",
+      "TOP",
+      "for",
+      "30",
+      "days"
+    ],
+    "ner_tags": [
+      12,
+      0,
+      10,
+      12,
+      4,
+      8,
+      12,
+      6,
+      7
+    ],
+    "text": "Cap Paracetamol 10IU once daily TOP for 30 days"
+  }
+]

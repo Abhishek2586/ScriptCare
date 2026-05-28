@@ -8,6 +8,7 @@ import Home from './pages/Home'
 import History from './pages/History'
 import About from './pages/About'
 import Profile from './pages/Profile'
+import GeminiKeyManager from './components/GeminiKeyManager'
 
 /**
  * ProtectedRoute — redirects to /login if user is not authenticated.
@@ -22,6 +23,7 @@ function ProtectedRoute({ children }) {
 function App() {
   return (
     <Router>
+      <GeminiKeyManager />
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/login" element={<Login />} />

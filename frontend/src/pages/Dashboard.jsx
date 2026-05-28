@@ -68,6 +68,14 @@ export default function Dashboard() {
       }
       setState('results');
     } catch (err) {
+      const primaryDetail = err.response?.data?.detail;
+      if (typeof primaryDetail === 'string' && primaryDetail.includes('GEMINI_QUOTA_EXCEEDED')) {
+        window.dispatchEvent(new CustomEvent('open-gemini-key-modal'));
+        setErrorMsg("Gemini API limit reached. Please provide a new key to continue.");
+        setState('error');
+        return;
+      }
+
       // Fallback to basic analyze if new endpoint fails
       try {
         const data = await analyzePrescription(selectedFile);
@@ -82,7 +90,12 @@ export default function Dashboard() {
         }
       } catch (err2) {
         const detail = err2.response?.data?.detail || 'Analysis failed. Please try again.';
-        setErrorMsg(detail);
+        if (typeof detail === 'string' && detail.includes('GEMINI_QUOTA_EXCEEDED')) {
+          window.dispatchEvent(new CustomEvent('open-gemini-key-modal'));
+          setErrorMsg("Gemini API limit reached. Please provide a new key to continue.");
+        } else {
+          setErrorMsg(detail);
+        }
         setState('error');
       }
     }

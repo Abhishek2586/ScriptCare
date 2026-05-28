@@ -165,21 +165,10 @@ def _lookup_drug(name: str) -> Optional[Dict]:
 
 
 def _enrich_with_fastrouter(medications: List[Dict]) -> Dict[str, Any]:
-    """Use FastRouter (Llama 3 / Claude) to get extra details for all medications at once + patient condition."""
-    try:
-        from openai import OpenAI
-    except ImportError:
-        return {}
-
-    api_key = os.environ.get("FASTROUTER_API_KEY")
-    if not api_key or not medications:
+    """Use Gemini (or FastRouter fallback) to get extra details for medications."""
+    if not medications:
         return {}
         
-    client = OpenAI(
-        base_url="https://api.fastrouter.ai/api/v1",
-        api_key=api_key
-    )
-    
     drug_names = [med.get("drug", {}).get("name", "Unknown") for med in medications]
     
     prompt = (
@@ -192,19 +181,43 @@ def _enrich_with_fastrouter(medications: List[Dict]) -> Dict[str, Any]:
         "    \"drug_name\": {\n"
         "      \"purpose\": \"1-2 lines on what this medicine does.\",\n"
         "      \"contents\": \"Chemical contents/salts (e.g. Paracetamol 500mg).\",\n"
-        "      \"red_flags\": [\"List of 1-3 critical warnings or 'Stop taking if...' rules\"]\n"
+        "      \"generic_name\": \"The generic name of the drug.\",\n"
+        "      \"brand_alternatives\": [\"2-3 popular alternative brands\"],\n"
+        "      \"red_flags\": [\"List of 1-3 critical warnings or 'Stop taking if...' rules\"],\n"
+        "      \"side_effects\": [\"List of 2-3 common side effects\"],\n"
+        "      \"precautions\": [\"List of 1-2 important precautions\"]\n"
         "    }\n"
         "  }\n"
         "}\n"
         "Do not include any markdown, just valid JSON."
     )
     
+    # Try Gemini first as it's more reliable and configured
     try:
+        import google.generativeai as genai
+        import re
+        gemini_api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+        if gemini_api_key:
+            genai.configure(api_key=gemini_api_key)
+            model = genai.GenerativeModel("gemini-1.5-flash-latest")
+            response = model.generate_content(prompt, generation_config=genai.GenerationConfig(temperature=0.1))
+            result_json = (response.text or "").strip()
+            result_json = re.sub(r"^```(?:json)?\s*|\s*```$", "", result_json, flags=re.I)
+            return json.loads(result_json.strip())
+    except Exception as e:
+        logger.error(f"[enrichment] Gemini failed, falling back to FastRouter: {e}")
+
+    # Fallback to FastRouter
+    try:
+        from openai import OpenAI
+        api_key = os.environ.get("FASTROUTER_API_KEY")
+        if not api_key:
+            return {}
+        client = OpenAI(base_url="https://api.fastrouter.ai/api/v1", api_key=api_key)
         response = client.chat.completions.create(
-            model="anthropic/claude-opus-4.7",
+            model="gpt-4o-mini", # Use a real model instead of the hallucinated claude-opus-4.7
             messages=[{"role": "user", "content": prompt}],
         )
-        
         result_json = response.choices[0].message.content
         if result_json.startswith("```json"):
             result_json = result_json[7:]
@@ -212,10 +225,9 @@ def _enrich_with_fastrouter(medications: List[Dict]) -> Dict[str, Any]:
             result_json = result_json[3:]
         if result_json.endswith("```"):
             result_json = result_json[:-3]
-        
         return json.loads(result_json.strip())
     except Exception as e:
-        logger.error(f"[fastrouter] Enrichment failed: {e}")
+        logger.error(f"[enrichment] FastRouter failed: {e}")
         return {}
 
 
@@ -341,21 +353,25 @@ def _build_medication_details(medications: List[Dict]) -> List[Dict]:
 
         freq_val = freq.get("value", "") if freq else ""
         freq_expanded = freq.get("expanded") or _expand_frequency(freq_val) or freq_val
+        
+        purpose_fallback = info.get("purpose", "") if info else ""
+        if not purpose_fallback:
+            purpose_fallback = "Please consult your doctor for details."
 
         details.append({
             "index": idx,
             "drug_name": name,
-            "generic_name": info.get("generic", name) if info else name,
+            "generic_name": med.get("generic_name") or (info.get("generic", name) if info else name),
             "drug_class": info.get("class", "Pharmaceutical") if info else "Pharmaceutical",
-            "brand_alternatives": info.get("brands", []) if info else [],
+            "brand_alternatives": med.get("brand_alternatives") or (info.get("brands", []) if info else []),
             "dosage": f"{dosage.get('amount', '')} {dosage.get('unit', '')}".strip(),
             "frequency": freq_val,
             "frequency_expanded": freq_expanded,
             "duration": f"{dur.get('value', '')} {dur.get('unit', '')}".strip() if dur else "",
             "timing_instruction": TIMING_LABELS.get(info.get("timing", "any"), "With or without food") if info else "As prescribed",
-            "purpose": info.get("purpose", "Please consult your doctor for details.") if info else "Please consult your doctor for details.",
-            "precautions": info.get("precautions", []) if info else [],
-            "side_effects": info.get("side_effects", []) if info else [],
+            "purpose": med.get("purpose") or purpose_fallback,
+            "precautions": med.get("precautions") or (info.get("precautions", []) if info else []),
+            "side_effects": med.get("side_effects") or (info.get("side_effects", []) if info else []),
             "confidence": med.get("drug", {}).get("confidence", 0.0),
             "contents": med.get("contents", ""),
             "red_flags": med.get("red_flags", [])

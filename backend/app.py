@@ -21,6 +21,7 @@ import os
 import sys
 import time
 import uuid
+import concurrent.futures
 from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Any, Dict, List, Optional
@@ -70,6 +71,9 @@ from .auth import (
 class UserCreate(BaseModel):
     username: str
     password: str
+
+class GeminiKeyRequest(BaseModel):
+    api_key: str
 
 # ── Project roots ──────────────────────────────────────────────────────────────
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
@@ -485,9 +489,12 @@ def run_full_pipeline(image_path: Path, report_id: str) -> Dict[str, Any]:
     def _run_vision():
         ve = _get_vision_extractor()
         if ve and ve.is_available:
-            # Send RAW image to Vision LLM (Gemini handles raw images well,
-            # no need for the slower preprocessing step)
-            return ve.extract_from_image(str(image_path))
+            # Send RAW image to Vision LLM
+            res = ve.extract_from_image(str(image_path))
+            if res is None and ve.last_error:
+                # Any complete failure of Vision LLM prompts the user for a new API key
+                return {"_error": "GEMINI_QUOTA_EXCEEDED", "_msg": ve.last_error}
+            return res
         return None
 
     def _run_detection():
@@ -505,6 +512,10 @@ def run_full_pipeline(image_path: Path, report_id: str) -> Dict[str, Any]:
 
         try:
             vision_result = vision_future.result(timeout=60)
+            if vision_result and "_error" in vision_result:
+                raise HTTPException(status_code=429, detail=f"GEMINI_QUOTA_EXCEEDED: {vision_result['_msg']}")
+        except HTTPException:
+            raise
         except Exception as e:
             logger.error(f"[pipeline] Vision LLM thread failed: {e}")
             vision_result = None
@@ -539,16 +550,26 @@ def run_full_pipeline(image_path: Path, report_id: str) -> Dict[str, Any]:
 
     # SLOW PATH — TrOCR on each detected region (Fallback if Vision fails)
     recognized_text: List[Dict[str, Any]] = []
-    for det in detections:
+    
+    def _process_crop(det):
         text = _run_trocr(det["crop_path"])
         if text:
-            recognized_text.append({
+            return {
                 "region_id":  Path(det["crop_path"]).stem,
                 "class":      det["class"],
                 "text":       text,
                 "confidence": det["confidence"],
                 "bbox":       det["bbox"],
-            })
+            }
+        return None
+
+    # Run TrOCR models in parallel for 4x speedup
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as crop_executor:
+        futures = [crop_executor.submit(_process_crop, det) for det in detections]
+        for future in concurrent.futures.as_completed(futures):
+            res = future.result()
+            if res:
+                recognized_text.append(res)
 
     # NER (Fallback if Vision fails)
     htr_output = {
@@ -625,23 +646,23 @@ def _enrich_medications(
         r'|-$'              # trailing hyphen
     )
 
-    for med in medications:
+    def _process_med(med):
         item = dict(med)
         drug_name  = item.get("drug", {}).get("name", "")
         
         # Skip if the drug name is obviously noise
         clean_name = drug_name.strip().lower()
         if not clean_name or clean_name in bogus_names or len(clean_name) <= 3:
-            continue
+            return None
 
         # Reject chemical-notation gibberish
         if _bogus_pattern.search(clean_name):
-            continue
+            return None
 
         # Reject if too few alphabetic characters
         alpha_count = sum(1 for c in clean_name if c.isalpha())
         if alpha_count / max(len(clean_name), 1) < 0.60:
-            continue
+            return None
 
         validation = get_ner_pipeline().drug_validator.validate_drug(drug_name) if drug_name else {"valid": False}
         alternatives = []
@@ -667,7 +688,15 @@ def _enrich_medications(
             "Original prescription medicine kept as-is. Alternatives are suggestions only."
             if alternatives else ""
         )
-        enriched.append(item)
+        return item
+
+    # Process all medications in parallel (matches user's '10 machines in a day' idea!)
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as enrich_executor:
+        futures = [enrich_executor.submit(_process_med, med) for med in medications]
+        for future in concurrent.futures.as_completed(futures):
+            res = future.result()
+            if res:
+                enriched.append(res)
 
     # ── Deduplicate enriched medications (same drug name → keep highest confidence) ──
     seen_drugs: dict = {}
@@ -777,6 +806,33 @@ def login_for_access_token(form_data: OAuth2PasswordRequestForm = Depends(), db:
     return {"access_token": access_token, "token_type": "bearer"}
 
 
+@app.post("/api/gemini/validate")
+def validate_gemini_key(req: GeminiKeyRequest):
+    key = req.api_key.strip()
+    if not key:
+        raise HTTPException(status_code=400, detail="API Key is empty")
+    
+    try:
+        import google.generativeai as genai
+        genai.configure(api_key=key)
+        
+        # Test the key by listing models
+        models = [m.name for m in genai.list_models() if 'generateContent' in m.supported_generation_methods]
+        if not models:
+            raise HTTPException(status_code=400, detail="No models accessible with this key")
+        
+        # Apply the key globally for this process
+        os.environ["GEMINI_API_KEY"] = key
+        
+        # Force the VisionExtractor to re-initialize on the next request with the new key
+        global _vision_extractor
+        _vision_extractor = None
+        
+        return {"status": "success", "message": "API key configured successfully!"}
+    except Exception as e:
+        raise HTTPException(status_code=400, detail=f"Invalid API Key: {str(e)}")
+
+
 @app.post("/api/analyze")
 async def analyze_prescription(
     file: UploadFile = File(...),
@@ -835,6 +891,13 @@ async def analyze_prescription(
             med["purpose"] = llm_info.get("purpose", med.get("purpose", ""))
             med["contents"] = llm_info.get("contents", "")
             med["red_flags"] = llm_info.get("red_flags", [])
+            med["generic_name"] = llm_info.get("generic_name", "")
+            if "brand_alternatives" in llm_info and isinstance(llm_info["brand_alternatives"], list):
+                med["brand_alternatives"] = llm_info["brand_alternatives"]
+            if "side_effects" in llm_info and isinstance(llm_info["side_effects"], list):
+                med["side_effects"] = llm_info["side_effects"]
+            if "precautions" in llm_info and isinstance(llm_info["precautions"], list):
+                med["precautions"] = llm_info["precautions"]
 
     result = {
         "prescription_id":        report_id,
@@ -976,14 +1039,18 @@ def get_detailed_analysis(
         raise HTTPException(status_code=404, detail="Prescription not found")
 
     medications = item.get("full_result", {}).get("medications", [])
+    condition_guess = item.get("full_result", {}).get("condition_guess", "")
+    
     if not medications:
         # Try top-level result key
         medications = item.get("medications", [])
+        condition_guess = item.get("condition_guess", condition_guess)
 
     report = generate_analysis_report(
         medications=medications,
         prescription_id=report_id,
         processing_time_sec=0.0,
+        condition_guess=condition_guess,
     )
     return report
 
@@ -1047,6 +1114,13 @@ async def analyze_and_generate_report(
             med["purpose"] = llm_info.get("purpose", med.get("purpose", ""))
             med["contents"] = llm_info.get("contents", "")
             med["red_flags"] = llm_info.get("red_flags", [])
+            med["generic_name"] = llm_info.get("generic_name", "")
+            if "brand_alternatives" in llm_info and isinstance(llm_info["brand_alternatives"], list):
+                med["brand_alternatives"] = llm_info["brand_alternatives"]
+            if "side_effects" in llm_info and isinstance(llm_info["side_effects"], list):
+                med["side_effects"] = llm_info["side_effects"]
+            if "precautions" in llm_info and isinstance(llm_info["precautions"], list):
+                med["precautions"] = llm_info["precautions"]
 
     result = {
         "prescription_id": report_id,

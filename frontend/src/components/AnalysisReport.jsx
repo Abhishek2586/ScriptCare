@@ -143,11 +143,6 @@ function MedicationsTab({ report }) {
                 </div>
               </div>
               <div className="flex items-center gap-3">
-                {conf > 0 && (
-                  <span className={`text-xs font-semibold px-2 py-0.5 rounded-full ${confColor}`}>
-                    {confPct}% confidence
-                  </span>
-                )}
                 <svg
                   className={`w-4 h-4 text-on-surface-variant transition-transform ${isOpen ? 'rotate-180' : ''}`}
                   fill="none" viewBox="0 0 24 24" stroke="currentColor"

@@ -1,0 +1,51 @@
+{
+  "images": [
+    {
+      "filename": "crop_001.jpg",
+      "width": 224,
+      "height": 64,
+      "text": "Paracetamol 500mg",
+      "confidence": null,
+      "notes": "Example annotation- replace with actual text"
+    },
+    {
+      "filename": "crop_002.jpg",
+      "width": 180,
+      "height": 48,
+      "text": "Take one tablet twice daily",
+      "confidence": null,
+      "notes": "Example annotation- replace with actual text"
+    },
+    {
+      "filename": "crop_003.jpg",
+      "width": 200,
+      "height": 56,
+      "text": "Dr. John Smith",
+      "confidence": null,
+      "notes": "Example annotation - replace with actual text"
+    },
+    {
+      "filename": "crop_004.jpg",
+      "width": 250,
+      "height": 72,
+      "text": "Patient: Jane Doe",
+      "confidence": null,
+      "notes": "Example annotation - replace with actual text"
+    },
+    {
+      "filename": "crop_005.jpg",
+      "width": 190,
+      "height": 50,
+      "text": "After meals",
+      "confidence": null,
+      "notes": "Example annotation - replace with actual text"
+    }
+  ],
+  "metadata": {
+    "total_images": 5,
+    "labeled_images": 5,
+    "version": "1.0",
+    "created_date": "2026-03-10",
+    "description": "Sample annotation template for medical prescription HTR training"
+  }
+}

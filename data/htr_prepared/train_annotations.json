@@ -1,0 +1,2007 @@
+{
+  "images": [
+    {
+      "filename": "synth_train_0000.jpg",
+      "text": "Bromopridum"
+    },
+    {
+      "filename": "synth_train_0001.jpg",
+      "text": "Vonifimod"
+    },
+    {
+      "filename": "synth_train_0002.jpg",
+      "text": "Naflocort anhydrous"
+    },
+    {
+      "filename": "synth_train_0003.jpg",
+      "text": "3-(4-fluorophenyl)-5-phenyl-4H-1,2,4-triazole"
+    },
+    {
+      "filename": "synth_train_0004.jpg",
+      "text": "CAStem"
+    },
+    {
+      "filename": "synth_train_0005.jpg",
+      "text": "Heat shock protein-peptide complex-96 vaccine"
+    },
+    {
+      "filename": "synth_train_0006.jpg",
+      "text": "Isosulfan blue"
+    },
+    {
+      "filename": "synth_train_0007.jpg",
+      "text": "Ketoprofeno"
+    },
+    {
+      "filename": "synth_train_0008.jpg",
+      "text": "Ivospemin"
+    },
+    {
+      "filename": "synth_train_0009.jpg",
+      "text": "Thioctic acid amide"
+    },
+    {
+      "filename": "synth_train_0010.jpg",
+      "text": "16-alpha-(18-Fluoro)-17betaestradiol"
+    },
+    {
+      "filename": "synth_train_0011.jpg",
+      "text": "Festamoxin"
+    },
+    {
+      "filename": "synth_train_0012.jpg",
+      "text": "2-Methyl-2-propanyl [(1S)-2-methyl-1-(1,3,4-oxadiazol-2-yl)propyl]carbamate"
+    },
+    {
+      "filename": "synth_train_0013.jpg",
+      "text": "Armodafinilum"
+    },
+    {
+      "filename": "synth_train_0014.jpg",
+      "text": "Biomide 6"
+    },
+    {
+      "filename": "synth_train_0015.jpg",
+      "text": "Dna (recombinant vaccinia virus strain livp clone gl-onc1)"
+    },
+    {
+      "filename": "synth_train_0016.jpg",
+      "text": "GNAPHALIUM POLYCEPHALUM"
+    },
+    {
+      "filename": "synth_train_0017.jpg",
+      "text": "2'-Deoxyguanosine-5'-Monophosphate"
+    },
+    {
+      "filename": "synth_train_0018.jpg",
+      "text": "Diphenyl(3-(1-piperidyl)propyl)carbinol"
+    },
+    {
+      "filename": "synth_train_0019.jpg",
+      "text": "Streptococcus pneumoniae type 22f capsular polysaccharide antigen"
+    },
+    {
+      "filename": "synth_train_0020.jpg",
+      "text": "Acetylcysteine zinc"
+    },
+    {
+      "filename": "synth_train_0021.jpg",
+      "text": "methyl 5-(phenylthio)-2-benzimidazolecarbamate"
+    },
+    {
+      "filename": "synth_train_0022.jpg",
+      "text": "D-Aspartic Acid"
+    },
+    {
+      "filename": "synth_train_0023.jpg",
+      "text": "2,5-Dimethoxy-4-ethylthioamphetamine"
+    },
+    {
+      "filename": "synth_train_0024.jpg",
+      "text": "Emapalumab-Izsg"
+    },
+    {
+      "filename": "synth_train_0025.jpg",
+      "text": "SMART SAN HAND SANITIZER FRAGRANCE-FREE"
+    },
+    {
+      "filename": "synth_train_0026.jpg",
+      "text": "Interleukin-2 aldesleukin"
+    },
+    {
+      "filename": "synth_train_0027.jpg",
+      "text": "Dna Plasmid Expressing Diphtheria Toxin Triggered By The Presence Of Oncofetal Gene H19"
+    },
+    {
+      "filename": "synth_train_0028.jpg",
+      "text": "Linaprazan glurate"
+    },
+    {
+      "filename": "synth_train_0029.jpg",
+      "text": "1-(3-(4-(3,4-difluoro-2-(trifluoromethyl)phenyl)piperidine-1-carbonyl)-1h,4h,5h,6h,7h-pyrazolo(3,4-c)pyridin-6-yl)ethan-1-one"
+    },
+    {
+      "filename": "synth_train_0030.jpg",
+      "text": "Isonicotinic acid 2-((2-benzylcarbamoyl)ethyl)hydrazide"
+    },
+    {
+      "filename": "synth_train_0031.jpg",
+      "text": "Technetium (99mtc) trofolastat chloride"
+    },
+    {
+      "filename": "synth_train_0032.jpg",
+      "text": "D-glucitol, 1,5-anhydro-1-c-(7-chloro-6-((4-cyclopropylphenyl)methyl)-2,3-dihydro-4-benzofuranyl)-, (1s)-"
+    },
+    {
+      "filename": "synth_train_0033.jpg",
+      "text": "\u03b1-dihydroergocryptine"
+    },
+    {
+      "filename": "synth_train_0034.jpg",
+      "text": "Domestic Cattle Gallstone"
+    },
+    {
+      "filename": "synth_train_0035.jpg",
+      "text": "FDL169"
+    },
+    {
+      "filename": "synth_train_0036.jpg",
+      "text": "Bepirovirsen"
+    },
+    {
+      "filename": "synth_train_0037.jpg",
+      "text": "trichlor"
+    },
+    {
+      "filename": "synth_train_0038.jpg",
+      "text": "Nomlabofusp"
+    },
+    {
+      "filename": "synth_train_0039.jpg",
+      "text": "(R)-6,8-thioctic acid"
+    },
+    {
+      "filename": "synth_train_0040.jpg",
+      "text": "17beta oestradiol"
+    },
+    {
+      "filename": "synth_train_0041.jpg",
+      "text": "17alpha-hydroxyprogesterone"
+    },
+    {
+      "filename": "synth_train_0042.jpg",
+      "text": "Montmorrillonite"
+    },
+    {
+      "filename": "synth_train_0043.jpg",
+      "text": "ECT-001 expanded cord blood"
+    },
+    {
+      "filename": "synth_train_0044.jpg",
+      "text": "TNT119"
+    },
+    {
+      "filename": "synth_train_0045.jpg",
+      "text": "Capobenic acid"
+    },
+    {
+      "filename": "synth_train_0046.jpg",
+      "text": "Sulazuril"
+    },
+    {
+      "filename": "synth_train_0047.jpg",
+      "text": "Nadifloxacin"
+    },
+    {
+      "filename": "synth_train_0048.jpg",
+      "text": "3-CHLORO-2,2-DIMETHYL-N-[4-(TRIFLUOROMETHYL)PHENYL]PROPANAMIDE"
+    },
+    {
+      "filename": "synth_train_0049.jpg",
+      "text": "Zolenzepine"
+    },
+    {
+      "filename": "synth_train_0050.jpg",
+      "text": "hRPE cell therapy"
+    },
+    {
+      "filename": "synth_train_0051.jpg",
+      "text": "2-Propionyl-10-(2-(dimethylamino)propyl)phenothiazine"
+    },
+    {
+      "filename": "synth_train_0052.jpg",
+      "text": "4-demethylepipodophyllotoxin \u03b2-D-ethylideneglucoside"
+    },
+    {
+      "filename": "synth_train_0053.jpg",
+      "text": "L-lysine, s-((2r)-2,3-bis((1-oxohexadecyl)oxy)propyl)-l-cysteinylglycyl-l-asparaginyl-l-asparaginyl-l-.alpha.-aspartyl-l-.alpha.-glutamyl-l-seryl-l-asparaginyl-l-isoleucyl-l-seryl-l-phenylalanyl-l-lysyl-l-.alpha.-glutamyl-"
+    },
+    {
+      "filename": "synth_train_0054.jpg",
+      "text": "Dimenhidrinato"
+    },
+    {
+      "filename": "synth_train_0055.jpg",
+      "text": "Pociredir"
+    },
+    {
+      "filename": "synth_train_0056.jpg",
+      "text": "Hyoscine methyl bromide"
+    },
+    {
+      "filename": "synth_train_0057.jpg",
+      "text": "RH-OLIGOPEPTIDE-2"
+    },
+    {
+      "filename": "synth_train_0058.jpg",
+      "text": "1h-pyrazole-1-propanenitrile, .beta.-(cyclopentyl-2,2,3,3,4,4,5,5-d8)-4-(7h-pyrrolo(2,3-d)pyrimidin-4-yl)-, (.beta.r)-"
+    },
+    {
+      "filename": "synth_train_0059.jpg",
+      "text": "(2E)-1-[2-hydroxy-4-methoxy-5-(3-methylbut-2-en-1-yl)phenyl]-3-(4-hydroxyphenyl)prop-2-en-1-one"
+    },
+    {
+      "filename": "synth_train_0060.jpg",
+      "text": "Lomefloxacinum"
+    },
+    {
+      "filename": "synth_train_0061.jpg",
+      "text": "(2S)-2-acetamido-4-(methylsulfanyl)butanoic acid"
+    },
+    {
+      "filename": "synth_train_0062.jpg",
+      "text": "R-(-)-Gossypol acetic acid"
+    },
+    {
+      "filename": "synth_train_0063.jpg",
+      "text": "C.I. Acid Red 2"
+    },
+    {
+      "filename": "synth_train_0064.jpg",
+      "text": "PACLITAXEL"
+    },
+    {
+      "filename": "synth_train_0065.jpg",
+      "text": "deptropina"
+    },
+    {
+      "filename": "synth_train_0066.jpg",
+      "text": "Tripegfilgrastim"
+    },
+    {
+      "filename": "synth_train_0067.jpg",
+      "text": "Chromonar"
+    },
+    {
+      "filename": "synth_train_0068.jpg",
+      "text": "Coffea sundana seed"
+    },
+    {
+      "filename": "synth_train_0069.jpg",
+      "text": "Peppermint Bark Antiperspirant"
+    },
+    {
+      "filename": "synth_train_0070.jpg",
+      "text": "Voretigene Neparvovec-rzyl"
+    },
+    {
+      "filename": "synth_train_0071.jpg",
+      "text": "Zevaquenabant"
+    },
+    {
+      "filename": "synth_train_0072.jpg",
+      "text": "Indoxyl-3-sulphate"
+    },
+    {
+      "filename": "synth_train_0073.jpg",
+      "text": "4-(Ethylthio)-2,5-dimethoxy-alpha-methylbenzeneethanamine"
+    },
+    {
+      "filename": "synth_train_0074.jpg",
+      "text": "Camphor (natural)"
+    },
+    {
+      "filename": "synth_train_0075.jpg",
+      "text": "Y"
+    },
+    {
+      "filename": "synth_train_0076.jpg",
+      "text": "Ethyl n-benzylcyclopropanecarbamate"
+    },
+    {
+      "filename": "synth_train_0077.jpg",
+      "text": "TAS-117"
+    },
+    {
+      "filename": "synth_train_0078.jpg",
+      "text": "phenanthren-9-amine"
+    },
+    {
+      "filename": "synth_train_0079.jpg",
+      "text": "Nicotinamide Mononucleotide"
+    },
+    {
+      "filename": "synth_train_0080.jpg",
+      "text": "Mesulfamide"
+    },
+    {
+      "filename": "synth_train_0081.jpg",
+      "text": "Naveglitazar"
+    },
+    {
+      "filename": "synth_train_0082.jpg",
+      "text": "Bupropion"
+    },
+    {
+      "filename": "synth_train_0083.jpg",
+      "text": "Estradiol valerate"
+    },
+    {
+      "filename": "synth_train_0084.jpg",
+      "text": "Ethylene diamine tetra acetic acid"
+    },
+    {
+      "filename": "synth_train_0085.jpg",
+      "text": "2,2-dimethylbutanoic acid"
+    },
+    {
+      "filename": "synth_train_0086.jpg",
+      "text": "GCSF"
+    },
+    {
+      "filename": "synth_train_0087.jpg",
+      "text": "1h,10h-pyrrolo(1,2-c)purine-9,10,10-triol, 2,6-diamino-4-(((aminocarbonyl)oxy)methyl)-3a,4,8,9-tetrahydro-, 9-(hydrogen sulfate), (3as-(3a.alpha.,4.alpha.,9.beta.,10ar*))- 11.alpha.-hydroxysaxitoxin 11-sulfate"
+    },
+    {
+      "filename": "synth_train_0088.jpg",
+      "text": "FTC"
+    },
+    {
+      "filename": "synth_train_0089.jpg",
+      "text": "Proquinolate"
+    },
+    {
+      "filename": "synth_train_0090.jpg",
+      "text": "Sutoprofen"
+    },
+    {
+      "filename": "synth_train_0091.jpg",
+      "text": "AVOBENZONE,HOMOSALATE,OCTISALATE,OCTOCRYLENE"
+    },
+    {
+      "filename": "synth_train_0092.jpg",
+      "text": "5-Ethyl-2'-deoxyuridine"
+    },
+    {
+      "filename": "synth_train_0093.jpg",
+      "text": "Methylmethionine chloride"
+    },
+    {
+      "filename": "synth_train_0094.jpg",
+      "text": "Tungstate(19-), hexaoctacontaoxononaantimonateheneicosa-, heptadecaammonium disodium"
+    },
+    {
+      "filename": "synth_train_0095.jpg",
+      "text": ".alpha.-d-mannopyranose, 1-(dihydrogen phosphate)"
+    },
+    {
+      "filename": "synth_train_0096.jpg",
+      "text": "\u00e9tonogestrel"
+    },
+    {
+      "filename": "synth_train_0097.jpg",
+      "text": "18F-MISO"
+    },
+    {
+      "filename": "synth_train_0098.jpg",
+      "text": "Cadmium"
+    },
+    {
+      "filename": "synth_train_0099.jpg",
+      "text": "Tetraethyl dithiopyrophosphate"
+    },
+    {
+      "filename": "synth_train_0100.jpg",
+      "text": "Phosphomethylphosphonic acid adenosyl ester"
+    },
+    {
+      "filename": "synth_train_0101.jpg",
+      "text": "rPTH(1-84)"
+    },
+    {
+      "filename": "synth_train_0102.jpg",
+      "text": "Cerlapirdine"
+    },
+    {
+      "filename": "synth_train_0103.jpg",
+      "text": "IMMUNOGLOBULIN G4 (228-PROLINE, 234-ALANINE, 235-ALANINE), ANTI-(HUMAN TYROSINE KINASE RECEPTOR HER2) (HUMAN-MUS MUSCULUS MONOCLONAL PRS-343 .GAMMA.4-CHAIN) FUSION PROTEIN PEPTIDE (SYNTHETIC 15-AMINO ACID LINKER) FUSION PROTEIN WITH LIPOCALIN 2 (HUMAN MU"
+    },
+    {
+      "filename": "synth_train_0104.jpg",
+      "text": "canary grass pollen extract"
+    },
+    {
+      "filename": "synth_train_0105.jpg",
+      "text": "Carbasalato calcico"
+    },
+    {
+      "filename": "synth_train_0106.jpg",
+      "text": "GENTAMICIN SULFATE"
+    },
+    {
+      "filename": "synth_train_0107.jpg",
+      "text": "Desoxyepinephrine"
+    },
+    {
+      "filename": "synth_train_0108.jpg",
+      "text": "Buformine"
+    },
+    {
+      "filename": "synth_train_0109.jpg",
+      "text": "4-(cyclopropylamino)-2-((4-(4-(ethanesulfonyl)piperazin-1-yl)phenyl)amino)pyrimidine-5-carboxamide"
+    },
+    {
+      "filename": "synth_train_0110.jpg",
+      "text": "Ad-CD40L ISF35"
+    },
+    {
+      "filename": "synth_train_0111.jpg",
+      "text": "Venuceane"
+    },
+    {
+      "filename": "synth_train_0112.jpg",
+      "text": "Bemegridum"
+    },
+    {
+      "filename": "synth_train_0113.jpg",
+      "text": "MOXIFLOXACIN HYDROCHLORIDE"
+    },
+    {
+      "filename": "synth_train_0114.jpg",
+      "text": "{4-Amino-2-[(4-methoxyphenyl)amino]-1,3-thiazol-5-yl}(4-methoxyphenyl)methanone"
+    },
+    {
+      "filename": "synth_train_0115.jpg",
+      "text": "CLADODENDRON FRONDOSUM WHOLE"
+    },
+    {
+      "filename": "synth_train_0116.jpg",
+      "text": "2-ANILINO-6-CYCLOHEXYLMETHOXYPURINE"
+    },
+    {
+      "filename": "synth_train_0117.jpg",
+      "text": "Hexafluoroacetone Hydrate"
+    },
+    {
+      "filename": "synth_train_0118.jpg",
+      "text": "Silver wattle pollen"
+    },
+    {
+      "filename": "synth_train_0119.jpg",
+      "text": "Alemtuzumab"
+    },
+    {
+      "filename": "synth_train_0120.jpg",
+      "text": "(-)-phenserine"
+    },
+    {
+      "filename": "synth_train_0121.jpg",
+      "text": "Brachiara mutica pollen"
+    },
+    {
+      "filename": "synth_train_0122.jpg",
+      "text": "Sn Mesoporphyrin"
+    },
+    {
+      "filename": "synth_train_0123.jpg",
+      "text": "Saxon blue"
+    },
+    {
+      "filename": "synth_train_0124.jpg",
+      "text": "Pumice"
+    },
+    {
+      "filename": "synth_train_0125.jpg",
+      "text": "Zilpaterol"
+    },
+    {
+      "filename": "synth_train_0126.jpg",
+      "text": "Farnesyl pyrophosphate"
+    },
+    {
+      "filename": "synth_train_0127.jpg",
+      "text": "4'-deoxy-20',20'-difluoro-8'-norvincaleukoblastine"
+    },
+    {
+      "filename": "synth_train_0128.jpg",
+      "text": "Proglumetacin"
+    },
+    {
+      "filename": "synth_train_0129.jpg",
+      "text": "20-hydroxy-.alpha.-ecdysone"
+    },
+    {
+      "filename": "synth_train_0130.jpg",
+      "text": "LURASIDONE HYDROCHLORIDE"
+    },
+    {
+      "filename": "synth_train_0131.jpg",
+      "text": "B. longum"
+    },
+    {
+      "filename": "synth_train_0132.jpg",
+      "text": "Methylergonovine"
+    },
+    {
+      "filename": "synth_train_0133.jpg",
+      "text": "Camylofin"
+    },
+    {
+      "filename": "synth_train_0134.jpg",
+      "text": "Manidipino"
+    },
+    {
+      "filename": "synth_train_0135.jpg",
+      "text": "SUMATRIPTAN"
+    },
+    {
+      "filename": "synth_train_0136.jpg",
+      "text": "NIACINAMIDE, ADENOSINE"
+    },
+    {
+      "filename": "synth_train_0137.jpg",
+      "text": "Glutamic acid amide"
+    },
+    {
+      "filename": "synth_train_0138.jpg",
+      "text": "recombinant nematode anticoagulant protein c2 (rNAPc2)"
+    },
+    {
+      "filename": "synth_train_0139.jpg",
+      "text": "Rayon, purified"
+    },
+    {
+      "filename": "synth_train_0140.jpg",
+      "text": "5-Heptyl-6-hydroxy-1,3-benzothiazole-4,7-dione"
+    },
+    {
+      "filename": "synth_train_0141.jpg",
+      "text": "KX-2361"
+    },
+    {
+      "filename": "synth_train_0142.jpg",
+      "text": "Methylethylamine"
+    },
+    {
+      "filename": "synth_train_0143.jpg",
+      "text": "Ferricrocin-iron"
+    },
+    {
+      "filename": "synth_train_0144.jpg",
+      "text": "(+/-)-limonene"
+    },
+    {
+      "filename": "synth_train_0145.jpg",
+      "text": "17-alpha-Hydroxy-6-methyl-19-norpregna-4,6-diene-3,20-dione acetate"
+    },
+    {
+      "filename": "synth_train_0146.jpg",
+      "text": "Adenovirus encoding the recombinant CD40 ligand"
+    },
+    {
+      "filename": "synth_train_0147.jpg",
+      "text": "Danofloxacinum"
+    },
+    {
+      "filename": "synth_train_0148.jpg",
+      "text": "Dihydrostreptomycine"
+    },
+    {
+      "filename": "synth_train_0149.jpg",
+      "text": "Dimethyl sulfoxide"
+    },
+    {
+      "filename": "synth_train_0150.jpg",
+      "text": "T\u00e9noxicam"
+    },
+    {
+      "filename": "synth_train_0151.jpg",
+      "text": "1,4-Androstadien-17beta-ol-3-one"
+    },
+    {
+      "filename": "synth_train_0152.jpg",
+      "text": "ACETAMINOPHEN, DIPHENHYDRAMINE HCL, PHENYLEPHRINE HCL"
+    },
+    {
+      "filename": "synth_train_0153.jpg",
+      "text": "10-(3-dimethylaminopropyl)phenothiazin-3-yl methyl ketone"
+    },
+    {
+      "filename": "synth_train_0154.jpg",
+      "text": "Sodium bicarbonate"
+    },
+    {
+      "filename": "synth_train_0155.jpg",
+      "text": "Oil of eucalyptus"
+    },
+    {
+      "filename": "synth_train_0156.jpg",
+      "text": "Magnesium levulinate"
+    },
+    {
+      "filename": "synth_train_0157.jpg",
+      "text": "Oxyt\u00e9tracycline"
+    },
+    {
+      "filename": "synth_train_0158.jpg",
+      "text": "8-methoxy-4',5':6,7-furocoumarin"
+    },
+    {
+      "filename": "synth_train_0159.jpg",
+      "text": "N-[3-[(4-amino-6,7-dimethoxy-quinazolin-2-yl)- methyl-amino]propyl] tetrahydrofuran- 2-carboxamide"
+    },
+    {
+      "filename": "synth_train_0160.jpg",
+      "text": "Tositumomab I 131"
+    },
+    {
+      "filename": "synth_train_0161.jpg",
+      "text": "Chamomillae Romanae Flos"
+    },
+    {
+      "filename": "synth_train_0162.jpg",
+      "text": "5-pyrimidinecarboxamide, N-hydroxy-2-[[[2-(6-methoxy-3-pyridinyl)-4-(4-morpholinyl)thieno[3,2-d]pyrimidin-6-yl]methyl]methylamino]-"
+    },
+    {
+      "filename": "synth_train_0163.jpg",
+      "text": "HUMAN COAGULATION FACTOR VIII (FVIII, ANTIHEMOPHILIC FACTOR, AHF, PROCOAGULANT COMPONENT) WITH DELETED B-DOMAIN (746-1639)-SEQUENCE: SINGLE-CHAIN RECOMBINANT FVIII COMPOSED OF DOMAINS A1-A1-A2-A2 (1-740), THE B-DOMAIN N-AND C-TERMINAL FRAGMENTS (741-745)"
+    },
+    {
+      "filename": "synth_train_0164.jpg",
+      "text": "Pibrentasvir"
+    },
+    {
+      "filename": "synth_train_0165.jpg",
+      "text": "DR-01"
+    },
+    {
+      "filename": "synth_train_0166.jpg",
+      "text": "spiny pigweed pollen extract"
+    },
+    {
+      "filename": "synth_train_0167.jpg",
+      "text": "Ethyl 2-oxopropionate"
+    },
+    {
+      "filename": "synth_train_0168.jpg",
+      "text": "3-[2,6,8-Trioxo-9-[(2R,3R,4R)-2,3,4,5-tetrahydroxypentyl]-3H-purin-7-yl]propyl dihydrogen phosphate"
+    },
+    {
+      "filename": "synth_train_0169.jpg",
+      "text": "Oxonazine"
+    },
+    {
+      "filename": "synth_train_0170.jpg",
+      "text": "Bemegridum"
+    },
+    {
+      "filename": "synth_train_0171.jpg",
+      "text": "Chlordiazepoxidum"
+    },
+    {
+      "filename": "synth_train_0172.jpg",
+      "text": "NOREPINEPHRINE BITARTRATE"
+    },
+    {
+      "filename": "synth_train_0173.jpg",
+      "text": "Xylitol 5-P"
+    },
+    {
+      "filename": "synth_train_0174.jpg",
+      "text": "XC268BG"
+    },
+    {
+      "filename": "synth_train_0175.jpg",
+      "text": "Capravirina"
+    },
+    {
+      "filename": "synth_train_0176.jpg",
+      "text": "N-(CYANOMETHYL)-4-(2-(4-MORPHOLINOANILINO)PYRIMIDIN-4-YL)BENZAMIDE"
+    },
+    {
+      "filename": "synth_train_0177.jpg",
+      "text": "Coral snake (micrurus fulvius) immune globulin antivenin (equine)"
+    },
+    {
+      "filename": "synth_train_0178.jpg",
+      "text": "Cubic niter"
+    },
+    {
+      "filename": "synth_train_0179.jpg",
+      "text": "(+/-)-N-methylephedrine"
+    },
+    {
+      "filename": "synth_train_0180.jpg",
+      "text": "Mevinolinic acid"
+    },
+    {
+      "filename": "synth_train_0181.jpg",
+      "text": "CHITIN FROM CRAB SHELLS"
+    },
+    {
+      "filename": "synth_train_0182.jpg",
+      "text": "IDD594"
+    },
+    {
+      "filename": "synth_train_0183.jpg",
+      "text": "(S)-6-Methoxy-alpha-methyl-2-naphthaleneacetic acid"
+    },
+    {
+      "filename": "synth_train_0184.jpg",
+      "text": "Mirvetuximab soravtansine-gynx"
+    },
+    {
+      "filename": "synth_train_0185.jpg",
+      "text": "Vitamin B13"
+    },
+    {
+      "filename": "synth_train_0186.jpg",
+      "text": "Dutogliptin"
+    },
+    {
+      "filename": "synth_train_0187.jpg",
+      "text": "Norepinephrine"
+    },
+    {
+      "filename": "synth_train_0188.jpg",
+      "text": "SPK 1001"
+    },
+    {
+      "filename": "synth_train_0189.jpg",
+      "text": "16.alpha.-methyl-dichlorisone"
+    },
+    {
+      "filename": "synth_train_0190.jpg",
+      "text": "AGRIMONIA EUPATORIA"
+    },
+    {
+      "filename": "synth_train_0191.jpg",
+      "text": "carbamic acid 2-phenyltrimethylene ester"
+    },
+    {
+      "filename": "synth_train_0192.jpg",
+      "text": "cis-tetracosenoyl sulfatide"
+    },
+    {
+      "filename": "synth_train_0193.jpg",
+      "text": "CLARIFAST One Step Acne Treatment"
+    },
+    {
+      "filename": "synth_train_0194.jpg",
+      "text": "Anti-b7rp-1mab/baff"
+    },
+    {
+      "filename": "synth_train_0195.jpg",
+      "text": "FERRUM SULPHURICUM"
+    },
+    {
+      "filename": "synth_train_0196.jpg",
+      "text": "English Walnut Pollen"
+    },
+    {
+      "filename": "synth_train_0197.jpg",
+      "text": "AG 879"
+    },
+    {
+      "filename": "synth_train_0198.jpg",
+      "text": "Clazolimine"
+    },
+    {
+      "filename": "synth_train_0199.jpg",
+      "text": "Edetate copper disodium"
+    },
+    {
+      "filename": "synth_train_0200.jpg",
+      "text": "p-Toluenesulfonic acid"
+    },
+    {
+      "filename": "synth_train_0201.jpg",
+      "text": "Pegylated Granulocyte Colony Stimulating Factor"
+    },
+    {
+      "filename": "synth_train_0202.jpg",
+      "text": "Retinol"
+    },
+    {
+      "filename": "synth_train_0203.jpg",
+      "text": "Alkaloids, rauwolfia"
+    },
+    {
+      "filename": "synth_train_0204.jpg",
+      "text": "2-Pyridinecarboxamide, 6-(hexahydro-4-(1-(1-methylethyl)-4-piperidinyl)-1H-1,4-diazepin-1-yl)-N-4-pyridinyl-"
+    },
+    {
+      "filename": "synth_train_0205.jpg",
+      "text": "PG-530742"
+    },
+    {
+      "filename": "synth_train_0206.jpg",
+      "text": "Peltopepimut-S"
+    },
+    {
+      "filename": "synth_train_0207.jpg",
+      "text": "p1-(5'-adenosyl)p5-(5'-thymidyl)pentaphosphate"
+    },
+    {
+      "filename": "synth_train_0208.jpg",
+      "text": "RR6 azo-dye hapten"
+    },
+    {
+      "filename": "synth_train_0209.jpg",
+      "text": "Acid Reflux Relief"
+    },
+    {
+      "filename": "synth_train_0210.jpg",
+      "text": "6TG"
+    },
+    {
+      "filename": "synth_train_0211.jpg",
+      "text": "Immunoglobulin g1 (295-cysteine,300-glycine,305-cysteine), anti-(human programmed cell death 1) (human monoclonal 20c1.009 mab .gamma.1-chain), disulfide with human monoclonal 20c1.009 mab .kappa.-chain, dimer"
+    },
+    {
+      "filename": "synth_train_0212.jpg",
+      "text": "N-[2-(carbamimidamidooxy)ethyl]-2-{6-cyano-3-[(2,2-difluoro-2-pyridin-2-ylethyl)amino]-2-fluorophenyl}acetamide"
+    },
+    {
+      "filename": "synth_train_0213.jpg",
+      "text": "MYCOPHENOLIC ACID"
+    },
+    {
+      "filename": "synth_train_0214.jpg",
+      "text": "Pargeverinum"
+    },
+    {
+      "filename": "synth_train_0215.jpg",
+      "text": "Myoview"
+    },
+    {
+      "filename": "synth_train_0216.jpg",
+      "text": "cedar elm pollen extract"
+    },
+    {
+      "filename": "synth_train_0217.jpg",
+      "text": "Puromycin"
+    },
+    {
+      "filename": "synth_train_0218.jpg",
+      "text": "Isopropyl (2S)-3,4-dihydro-7-methoxy-2-((methylthio)methyl)-3-thioxo-1(2H)-quinoxalinecarboxylate"
+    },
+    {
+      "filename": "synth_train_0219.jpg",
+      "text": "Sorbitan monostearate"
+    },
+    {
+      "filename": "synth_train_0220.jpg",
+      "text": "Cdz-173 free base"
+    },
+    {
+      "filename": "synth_train_0221.jpg",
+      "text": "Lascufloxacin"
+    },
+    {
+      "filename": "synth_train_0222.jpg",
+      "text": "Meadow mushroom"
+    },
+    {
+      "filename": "synth_train_0223.jpg",
+      "text": "1,2-Distearoyllecithin"
+    },
+    {
+      "filename": "synth_train_0224.jpg",
+      "text": "Risatriptan"
+    },
+    {
+      "filename": "synth_train_0225.jpg",
+      "text": "L-cysteinamide, n-((4,7,10-tris(carboxymetnyl)-1,4,7,10-tetraazacyclodec-1-yl)acetyl)-d-phenylalanyl-l-cysteinyl-l-tyrosyl-d-tryptophyl-l-lysyl-l-threonyl-n-((1r,2r)-2-hydroxy-1-(hydroxymethyl)propyl)-, cyclic(2->7)-disulfide"
+    },
+    {
+      "filename": "synth_train_0226.jpg",
+      "text": "Eftansomatropin alfa"
+    },
+    {
+      "filename": "synth_train_0227.jpg",
+      "text": "rhu-TNFR:Fc"
+    },
+    {
+      "filename": "synth_train_0228.jpg",
+      "text": "6-hydroxymethylpterin diphosphate"
+    },
+    {
+      "filename": "synth_train_0229.jpg",
+      "text": "11\u03b2,21-dihydroxyprogesterone"
+    },
+    {
+      "filename": "synth_train_0230.jpg",
+      "text": "(S)-N-(4-carbamimidoylbenzyl)-1-(2-(cyclohexylamino)ethanoyl)pyrrolidine-2-carboxamide"
+    },
+    {
+      "filename": "synth_train_0231.jpg",
+      "text": "CP-96345"
+    },
+    {
+      "filename": "synth_train_0232.jpg",
+      "text": "KTH-222"
+    },
+    {
+      "filename": "synth_train_0233.jpg",
+      "text": "Solimastat"
+    },
+    {
+      "filename": "synth_train_0234.jpg",
+      "text": "CYCLOBENZAPRINE HYDROCHLORIDE"
+    },
+    {
+      "filename": "synth_train_0235.jpg",
+      "text": "D(+)-Glucose"
+    },
+    {
+      "filename": "synth_train_0236.jpg",
+      "text": "Freneslerbart"
+    },
+    {
+      "filename": "synth_train_0237.jpg",
+      "text": "yeast extract"
+    },
+    {
+      "filename": "synth_train_0238.jpg",
+      "text": "Cipaglucosidase alfa"
+    },
+    {
+      "filename": "synth_train_0239.jpg",
+      "text": "Methylolacetone"
+    },
+    {
+      "filename": "synth_train_0240.jpg",
+      "text": "1-Hydroxyethane-1,1-diphosphonate"
+    },
+    {
+      "filename": "synth_train_0241.jpg",
+      "text": "\u03b1-zeranol"
+    },
+    {
+      "filename": "synth_train_0242.jpg",
+      "text": "Avena Sativa (oat) kernel meal"
+    },
+    {
+      "filename": "synth_train_0243.jpg",
+      "text": "Methyltestosteronum"
+    },
+    {
+      "filename": "synth_train_0244.jpg",
+      "text": "Purified autologous type 1 regulatory T lymphocytes specific for human type II collagen"
+    },
+    {
+      "filename": "synth_train_0245.jpg",
+      "text": "Econazole"
+    },
+    {
+      "filename": "synth_train_0246.jpg",
+      "text": "Ibezapolstat"
+    },
+    {
+      "filename": "synth_train_0247.jpg",
+      "text": "recombinant nematode anticoagulant protein c2 (rNAPc2)"
+    },
+    {
+      "filename": "synth_train_0248.jpg",
+      "text": "N-(5-{3,4-difluoro-2-[(2-fluoro-4-iodophenyl)amino]phenyl}-1,3,4-oxadiazol-2-yl)ethane-1,2-diamine"
+    },
+    {
+      "filename": "synth_train_0249.jpg",
+      "text": "Teprotumumab"
+    },
+    {
+      "filename": "synth_train_0250.jpg",
+      "text": "valley oak pollen extract"
+    },
+    {
+      "filename": "synth_train_0251.jpg",
+      "text": "Terbutaline"
+    },
+    {
+      "filename": "synth_train_0252.jpg",
+      "text": "RPL-201"
+    },
+    {
+      "filename": "synth_train_0253.jpg",
+      "text": "D-mannose 1-phosphates"
+    },
+    {
+      "filename": "synth_train_0254.jpg",
+      "text": "D-157495"
+    },
+    {
+      "filename": "synth_train_0255.jpg",
+      "text": "Janagliflozin"
+    },
+    {
+      "filename": "synth_train_0256.jpg",
+      "text": "Benzthiazid"
+    },
+    {
+      "filename": "synth_train_0257.jpg",
+      "text": "ANAVEX2-73"
+    },
+    {
+      "filename": "synth_train_0258.jpg",
+      "text": "BBT-059"
+    },
+    {
+      "filename": "synth_train_0259.jpg",
+      "text": "Recombinant human heparan-N-sulfatase"
+    },
+    {
+      "filename": "synth_train_0260.jpg",
+      "text": "Pirozadil"
+    },
+    {
+      "filename": "synth_train_0261.jpg",
+      "text": "Drisapersen"
+    },
+    {
+      "filename": "synth_train_0262.jpg",
+      "text": "UDP-alpha-D-glucuronate"
+    },
+    {
+      "filename": "synth_train_0263.jpg",
+      "text": "Camphortree Leaf Oil"
+    },
+    {
+      "filename": "synth_train_0264.jpg",
+      "text": "tocilizumab-aazg"
+    },
+    {
+      "filename": "synth_train_0265.jpg",
+      "text": "Decholin"
+    },
+    {
+      "filename": "synth_train_0266.jpg",
+      "text": "Zuclopentixol"
+    },
+    {
+      "filename": "synth_train_0267.jpg",
+      "text": "Streptococcus pneumoniae type 1 capsular polysaccharide diphtheria CRM197 protein conjugate antigen"
+    },
+    {
+      "filename": "synth_train_0268.jpg",
+      "text": "Juniperus oxycedrus wood extract"
+    },
+    {
+      "filename": "synth_train_0269.jpg",
+      "text": "Cannabiscetin"
+    },
+    {
+      "filename": "synth_train_0270.jpg",
+      "text": "Papa\u00edna"
+    },
+    {
+      "filename": "synth_train_0271.jpg",
+      "text": "Iprazochrome"
+    },
+    {
+      "filename": "synth_train_0272.jpg",
+      "text": "Streptococcus pneumoniae type 33F capsular polysaccharide diphtheria CRM197 protein conjugate antigen"
+    },
+    {
+      "filename": "synth_train_0273.jpg",
+      "text": "Du Zhong Bark"
+    },
+    {
+      "filename": "synth_train_0274.jpg",
+      "text": "Levosimendan"
+    },
+    {
+      "filename": "synth_train_0275.jpg",
+      "text": "corticotropin-(1-24)"
+    },
+    {
+      "filename": "synth_train_0276.jpg",
+      "text": "Emicerfont"
+    },
+    {
+      "filename": "synth_train_0277.jpg",
+      "text": "Pyrazinecarboxamide"
+    },
+    {
+      "filename": "synth_train_0278.jpg",
+      "text": "Bromfenphos"
+    },
+    {
+      "filename": "synth_train_0279.jpg",
+      "text": "Prochlorpermazine"
+    },
+    {
+      "filename": "synth_train_0280.jpg",
+      "text": "Belimumab"
+    },
+    {
+      "filename": "synth_train_0281.jpg",
+      "text": "Acetazolamide Extended-Release"
+    },
+    {
+      "filename": "synth_train_0282.jpg",
+      "text": "G4544"
+    },
+    {
+      "filename": "synth_train_0283.jpg",
+      "text": "HPV-16 trojan peptide vaccine"
+    },
+    {
+      "filename": "synth_train_0284.jpg",
+      "text": "Colfoscerili palmitas"
+    },
+    {
+      "filename": "synth_train_0285.jpg",
+      "text": "St 567 br (as hbr)"
+    },
+    {
+      "filename": "synth_train_0286.jpg",
+      "text": "LIQUID BANDAGE"
+    },
+    {
+      "filename": "synth_train_0287.jpg",
+      "text": "Chiltepe Fruit"
+    },
+    {
+      "filename": "synth_train_0288.jpg",
+      "text": "Rapamycin, 7-o-demethyl-"
+    },
+    {
+      "filename": "synth_train_0289.jpg",
+      "text": "(S)-5-amino-5-carboxy-N,N,N-trimethyl-1-pentanaminium"
+    },
+    {
+      "filename": "synth_train_0290.jpg",
+      "text": "dTDP-6-deoxy-\u03b2-L-mannose"
+    },
+    {
+      "filename": "synth_train_0291.jpg",
+      "text": "Undecanaldehyde"
+    },
+    {
+      "filename": "synth_train_0292.jpg",
+      "text": "Pain Formula I Drops 2089"
+    },
+    {
+      "filename": "synth_train_0293.jpg",
+      "text": "Hyaluronidase (glycoprotein, sheep testis isoenzyme)"
+    },
+    {
+      "filename": "synth_train_0294.jpg",
+      "text": "Bergamot"
+    },
+    {
+      "filename": "synth_train_0295.jpg",
+      "text": "Utatrectinib"
+    },
+    {
+      "filename": "synth_train_0296.jpg",
+      "text": "7-Chloro-5-(2-chlorophenyl)-1,3-dihydro-3-hydroxy-1-methyl-2H-1,4-benzodiazepin-2-one"
+    },
+    {
+      "filename": "synth_train_0297.jpg",
+      "text": "6-(2,6-Dimethoxybenzamido)penicillanic acid"
+    },
+    {
+      "filename": "synth_train_0298.jpg",
+      "text": "Viomycine"
+    },
+    {
+      "filename": "synth_train_0299.jpg",
+      "text": "4-Hydroxy-4\u2032-methoxytolan"
+    },
+    {
+      "filename": "synth_train_0300.jpg",
+      "text": "3'-Fluoro-3'-deoxythymidine 5'-monophosphate"
+    },
+    {
+      "filename": "synth_train_0301.jpg",
+      "text": "Adamantane"
+    },
+    {
+      "filename": "synth_train_0302.jpg",
+      "text": "gamma-Vinyl-gamma-aminobutyric acid"
+    },
+    {
+      "filename": "synth_train_0303.jpg",
+      "text": "Velusetrag"
+    },
+    {
+      "filename": "synth_train_0304.jpg",
+      "text": "SARS-CoV-2 prefusion Spike delta TM protein, recombinant (B.1.351 strain)"
+    },
+    {
+      "filename": "synth_train_0305.jpg",
+      "text": "Datopotamab deruxtecan-dlnk"
+    },
+    {
+      "filename": "synth_train_0306.jpg",
+      "text": "N,N-diethyl-(+)-lysergamide"
+    },
+    {
+      "filename": "synth_train_0307.jpg",
+      "text": "L1 protein, Human papillomavirus type 33 Vaccine"
+    },
+    {
+      "filename": "synth_train_0308.jpg",
+      "text": "Epinine"
+    },
+    {
+      "filename": "synth_train_0309.jpg",
+      "text": "Anthoxanthum villosum whole"
+    },
+    {
+      "filename": "synth_train_0310.jpg",
+      "text": "Malonate Ion"
+    },
+    {
+      "filename": "synth_train_0311.jpg",
+      "text": "2-Hydroxyethyl Disulfide"
+    },
+    {
+      "filename": "synth_train_0312.jpg",
+      "text": "Sulfur hexafluoride"
+    },
+    {
+      "filename": "synth_train_0313.jpg",
+      "text": "Dimethyli sulfoxidum"
+    },
+    {
+      "filename": "synth_train_0314.jpg",
+      "text": "Aluminium magnesium hydroxide sulfate hydrate"
+    },
+    {
+      "filename": "synth_train_0315.jpg",
+      "text": "Diamorphine"
+    },
+    {
+      "filename": "synth_train_0316.jpg",
+      "text": "Fluocortolone hexanoate"
+    },
+    {
+      "filename": "synth_train_0317.jpg",
+      "text": "Influenza A virus A/South Australia/55/2014 live (attenuated) antigen"
+    },
+    {
+      "filename": "synth_train_0318.jpg",
+      "text": "Chlorphenesin"
+    },
+    {
+      "filename": "synth_train_0319.jpg",
+      "text": "4-(Acetylamino)-3-Amino Benzoic Acid"
+    },
+    {
+      "filename": "synth_train_0320.jpg",
+      "text": "1,2-Diphenyl-4-(2'-phenylsulfinethyl)-3,5-pyrazolidinedione"
+    },
+    {
+      "filename": "synth_train_0321.jpg",
+      "text": "(R)-3-(1-cyclopropyl-3-(2-fluoro-4-(trifluoromethoxy)benzyl)ureido)piperidine-1-carboxamide"
+    },
+    {
+      "filename": "synth_train_0322.jpg",
+      "text": "Colestyramine"
+    },
+    {
+      "filename": "synth_train_0323.jpg",
+      "text": "ACETAMINOPHEN, DEXTROMETHORPHAN HYDROBROMIDE, AND DOXYLAMINE SUCCINATE"
+    },
+    {
+      "filename": "synth_train_0324.jpg",
+      "text": "Archibone"
+    },
+    {
+      "filename": "synth_train_0325.jpg",
+      "text": "Ethaneperoxoic acid"
+    },
+    {
+      "filename": "synth_train_0326.jpg",
+      "text": "Cefetamet pivoxil"
+    },
+    {
+      "filename": "synth_train_0327.jpg",
+      "text": "(2S)-3-[(9H-fluoren-9-ylideneamino)oxy]-2-methylpropanoic acid"
+    },
+    {
+      "filename": "synth_train_0328.jpg",
+      "text": "Violaxanthin"
+    },
+    {
+      "filename": "synth_train_0329.jpg",
+      "text": "Somatropin [rDNA origin]"
+    },
+    {
+      "filename": "synth_train_0330.jpg",
+      "text": "Amylotetraose"
+    },
+    {
+      "filename": "synth_train_0331.jpg",
+      "text": "Archangel Root"
+    },
+    {
+      "filename": "synth_train_0332.jpg",
+      "text": "5-isopropyl-5-allylbarbituric acid"
+    },
+    {
+      "filename": "synth_train_0333.jpg",
+      "text": "Polyporus Obliquus Fruiting Body"
+    },
+    {
+      "filename": "synth_train_0334.jpg",
+      "text": "Influenza Virus Vaccine, Inactivated A-California-07-2009 X-179A (H1N1) strain"
+    },
+    {
+      "filename": "synth_train_0335.jpg",
+      "text": "Tifurac"
+    },
+    {
+      "filename": "synth_train_0336.jpg",
+      "text": "Adrenalone"
+    },
+    {
+      "filename": "synth_train_0337.jpg",
+      "text": "Soybean isoflavoues"
+    },
+    {
+      "filename": "synth_train_0338.jpg",
+      "text": "Aminomethanamidine"
+    },
+    {
+      "filename": "synth_train_0339.jpg",
+      "text": "QAV-680"
+    },
+    {
+      "filename": "synth_train_0340.jpg",
+      "text": "1-propanol"
+    },
+    {
+      "filename": "synth_train_0341.jpg",
+      "text": "Dried Rhizome of Acorus Calamus"
+    },
+    {
+      "filename": "synth_train_0342.jpg",
+      "text": "(-)-Warfarin"
+    },
+    {
+      "filename": "synth_train_0343.jpg",
+      "text": "V1003"
+    },
+    {
+      "filename": "synth_train_0344.jpg",
+      "text": "German Chamomile Extract"
+    },
+    {
+      "filename": "synth_train_0345.jpg",
+      "text": "Cyproterone acetate"
+    },
+    {
+      "filename": "synth_train_0346.jpg",
+      "text": "MIDAZOLAM"
+    },
+    {
+      "filename": "synth_train_0347.jpg",
+      "text": "Acide butanedio\u00efque"
+    },
+    {
+      "filename": "synth_train_0348.jpg",
+      "text": "Cocositol"
+    },
+    {
+      "filename": "synth_train_0349.jpg",
+      "text": "JAPANESE ENCEPHALITIS VIRUS VACCINE, INACTIVATED"
+    },
+    {
+      "filename": "synth_train_0350.jpg",
+      "text": "EDTA sodium"
+    },
+    {
+      "filename": "synth_train_0351.jpg",
+      "text": "Chondrus Platynus"
+    },
+    {
+      "filename": "synth_train_0352.jpg",
+      "text": "Phenforminum"
+    },
+    {
+      "filename": "synth_train_0353.jpg",
+      "text": "AVB-101"
+    },
+    {
+      "filename": "synth_train_0354.jpg",
+      "text": "1-(4-thiophen-2-ylphenyl)methanamine"
+    },
+    {
+      "filename": "synth_train_0355.jpg",
+      "text": "Tacrolimus anhydrous"
+    },
+    {
+      "filename": "synth_train_0356.jpg",
+      "text": "1-(4-(benzylamino)-7,8-dihydro-5H-pyrano[4,3-d]pyrimidin-2-yl)-2-methyl-1H-indole-4-carboxamide"
+    },
+    {
+      "filename": "synth_train_0357.jpg",
+      "text": "(2S)-1-(Dimethylamino)-3-(4-{[4-(2-methylimidazo[1,2-a]pyridin-3-yl)-2-pyrimidinyl]amino}phenoxy)-2-propanol"
+    },
+    {
+      "filename": "synth_train_0358.jpg",
+      "text": "PV903"
+    },
+    {
+      "filename": "synth_train_0359.jpg",
+      "text": "1-Hydroxy-2-S-glutathionyl-3-para-nitrophenoxy-propane"
+    },
+    {
+      "filename": "synth_train_0360.jpg",
+      "text": "Desoximetason"
+    },
+    {
+      "filename": "synth_train_0361.jpg",
+      "text": "Glycinamide"
+    },
+    {
+      "filename": "synth_train_0362.jpg",
+      "text": "Methyltrimethylene glycol"
+    },
+    {
+      "filename": "synth_train_0363.jpg",
+      "text": "Cloforex"
+    },
+    {
+      "filename": "synth_train_0364.jpg",
+      "text": "Pyrithyldione"
+    },
+    {
+      "filename": "synth_train_0365.jpg",
+      "text": "Lu 177"
+    },
+    {
+      "filename": "synth_train_0366.jpg",
+      "text": "Monosulfiram"
+    },
+    {
+      "filename": "synth_train_0367.jpg",
+      "text": "90y-epratuzumab"
+    },
+    {
+      "filename": "synth_train_0368.jpg",
+      "text": "Furfural"
+    },
+    {
+      "filename": "synth_train_0369.jpg",
+      "text": "Acidum ursodeoxycholicum"
+    },
+    {
+      "filename": "synth_train_0370.jpg",
+      "text": "Fosfocreatine"
+    },
+    {
+      "filename": "synth_train_0371.jpg",
+      "text": "Combretastatin A1 diphosphate"
+    },
+    {
+      "filename": "synth_train_0372.jpg",
+      "text": "Elemental cadmium"
+    },
+    {
+      "filename": "synth_train_0373.jpg",
+      "text": "YSPSL"
+    },
+    {
+      "filename": "synth_train_0374.jpg",
+      "text": "4-(Acetylamino)-3-Guanidinobenzoic Acid"
+    },
+    {
+      "filename": "synth_train_0375.jpg",
+      "text": "North Woods Derma Foam Hand Sanitizer"
+    },
+    {
+      "filename": "synth_train_0376.jpg",
+      "text": "Metronidazole"
+    },
+    {
+      "filename": "synth_train_0377.jpg",
+      "text": "Edotreotide lutetium Lu-177"
+    },
+    {
+      "filename": "synth_train_0378.jpg",
+      "text": "Capazine"
+    },
+    {
+      "filename": "synth_train_0379.jpg",
+      "text": "Maytansin-loaded anti-ceacam5 mab"
+    },
+    {
+      "filename": "synth_train_0380.jpg",
+      "text": "Felodipinum"
+    },
+    {
+      "filename": "synth_train_0381.jpg",
+      "text": "Enrofloxacine"
+    },
+    {
+      "filename": "synth_train_0382.jpg",
+      "text": "MOAB 2C4"
+    },
+    {
+      "filename": "synth_train_0383.jpg",
+      "text": "Echinacea purpurea"
+    },
+    {
+      "filename": "synth_train_0384.jpg",
+      "text": "(S)-N-(4-carbamimidoylbenzyl)-1-(3-cyclohexylpropanoyl)pyrrolidine-2-carboxamide"
+    },
+    {
+      "filename": "synth_train_0385.jpg",
+      "text": "Bimatoprost A Form"
+    },
+    {
+      "filename": "synth_train_0386.jpg",
+      "text": "WILD YAM"
+    },
+    {
+      "filename": "synth_train_0387.jpg",
+      "text": "M\u00e9tyrapone"
+    },
+    {
+      "filename": "synth_train_0388.jpg",
+      "text": "Norepinephrine"
+    },
+    {
+      "filename": "synth_train_0389.jpg",
+      "text": "(2S)-2-amino-3-butenoic acid"
+    },
+    {
+      "filename": "synth_train_0390.jpg",
+      "text": "Isocarboxazide"
+    },
+    {
+      "filename": "synth_train_0391.jpg",
+      "text": "He Shou Wu"
+    },
+    {
+      "filename": "synth_train_0392.jpg",
+      "text": "Allium Sativum bulb oil"
+    },
+    {
+      "filename": "synth_train_0393.jpg",
+      "text": "1,6-hexylenediamine"
+    },
+    {
+      "filename": "synth_train_0394.jpg",
+      "text": "ZIPRASIDONE HYDROCHLORIDE"
+    },
+    {
+      "filename": "synth_train_0395.jpg",
+      "text": "Bisfentidine"
+    },
+    {
+      "filename": "synth_train_0396.jpg",
+      "text": "Dornase alpha"
+    },
+    {
+      "filename": "synth_train_0397.jpg",
+      "text": "Starch 1500, pregelatinized"
+    },
+    {
+      "filename": "synth_train_0398.jpg",
+      "text": "FM-VP4"
+    },
+    {
+      "filename": "synth_train_0399.jpg",
+      "text": "1,8-Octylenediamine"
+    },
+    {
+      "filename": "synth_train_0400.jpg",
+      "text": "Benzyl formate"
+    },
+    {
+      "filename": "synth_train_0401.jpg",
+      "text": "Aminopromazine"
+    },
+    {
+      "filename": "synth_train_0402.jpg",
+      "text": "gadolinio"
+    },
+    {
+      "filename": "synth_train_0403.jpg",
+      "text": "Aminoquinuride"
+    },
+    {
+      "filename": "synth_train_0404.jpg",
+      "text": "Hexasodium phytate"
+    },
+    {
+      "filename": "synth_train_0405.jpg",
+      "text": "Matsupexole"
+    },
+    {
+      "filename": "synth_train_0406.jpg",
+      "text": "Iometin (131i)"
+    },
+    {
+      "filename": "synth_train_0407.jpg",
+      "text": "3-n-propylxanthine"
+    },
+    {
+      "filename": "synth_train_0408.jpg",
+      "text": "(4R,5S,6S)-3-((3S,5S)-5-((3-carboxyphenyl)carbamoyl)pyrrolidin-3-ylthio)-6-((R)-1-hydroxyethyl)-4-methyl-7-oxo-1-aza-bicyclo[3.2.0]hept-2-ene-2-carboxylic acid"
+    },
+    {
+      "filename": "synth_train_0409.jpg",
+      "text": "(2R,4S)-2-[(1R)-1-{[(2R)-2-Amino-2-(4-hydroxyphenyl)acetyl]amino}-2-oxoethyl]-5,5-dimethyl-1,3-thiazolidine-4-carboxylic acid"
+    },
+    {
+      "filename": "synth_train_0410.jpg",
+      "text": "N-phenyl-1H-pyrrolo[2,3-b]pyridin-3-amine"
+    },
+    {
+      "filename": "synth_train_0411.jpg",
+      "text": "Triclosanum"
+    },
+    {
+      "filename": "synth_train_0412.jpg",
+      "text": "Curcumarum Tuber Et Radix (Curcuma Longa)"
+    },
+    {
+      "filename": "synth_train_0413.jpg",
+      "text": "Infliximab-axxq"
+    },
+    {
+      "filename": "synth_train_0414.jpg",
+      "text": "(3,5-Bis Trifluoromethyl)-N-[4-Methyl-3-(4-Pyridin-3Yl-Pyrimidin-2-Yl Amino) Phenyl] Benzamide"
+    },
+    {
+      "filename": "synth_train_0415.jpg",
+      "text": "Biomodulin T"
+    },
+    {
+      "filename": "synth_train_0416.jpg",
+      "text": "Zingiber zingiber oil"
+    },
+    {
+      "filename": "synth_train_0417.jpg",
+      "text": "Manganese(II) gluconate"
+    },
+    {
+      "filename": "synth_train_0418.jpg",
+      "text": "Recombinant interleukin-2 human"
+    },
+    {
+      "filename": "synth_train_0419.jpg",
+      "text": "2,6-Diaminopimelic Acid"
+    },
+    {
+      "filename": "synth_train_0420.jpg",
+      "text": "S-Hexylglutathione"
+    },
+    {
+      "filename": "synth_train_0421.jpg",
+      "text": "D-Glucitol, 6-(dihydrogen phosphate)"
+    },
+    {
+      "filename": "synth_train_0422.jpg",
+      "text": "L-Asnase"
+    },
+    {
+      "filename": "synth_train_0423.jpg",
+      "text": "Atractylis ovata root"
+    },
+    {
+      "filename": "synth_train_0424.jpg",
+      "text": "Phalaris ciliata whole"
+    },
+    {
+      "filename": "synth_train_0425.jpg",
+      "text": "Perphenazine enantate"
+    },
+    {
+      "filename": "synth_train_0426.jpg",
+      "text": "4-[(6-chloropyrazin-2-yl)amino]benzenesulfonamide"
+    },
+    {
+      "filename": "synth_train_0427.jpg",
+      "text": "Sorbitan monooleate"
+    },
+    {
+      "filename": "synth_train_0428.jpg",
+      "text": "ACETAMINOPHEN, PAMABROM, PYRILAMINE MALEATE"
+    },
+    {
+      "filename": "synth_train_0429.jpg",
+      "text": "Oveporexton"
+    },
+    {
+      "filename": "synth_train_0430.jpg",
+      "text": "Avobenzone 3%, Homosalate 15%, Octisalate 5%, Octocrylene 6%"
+    },
+    {
+      "filename": "synth_train_0431.jpg",
+      "text": "Tacrine"
+    },
+    {
+      "filename": "synth_train_0432.jpg",
+      "text": "5-benzoyl-4-hydroxy-2-methoxybenzenesulfonic acid"
+    },
+    {
+      "filename": "synth_train_0433.jpg",
+      "text": "Ascorbato s\u00f3dico"
+    },
+    {
+      "filename": "synth_train_0434.jpg",
+      "text": "ION283"
+    },
+    {
+      "filename": "synth_train_0435.jpg",
+      "text": "FORE8394"
+    },
+    {
+      "filename": "synth_train_0436.jpg",
+      "text": "Melarsoprol"
+    },
+    {
+      "filename": "synth_train_0437.jpg",
+      "text": "meso-2,3-dimercaptosuccinic acid"
+    },
+    {
+      "filename": "synth_train_0438.jpg",
+      "text": "SF-1126"
+    },
+    {
+      "filename": "synth_train_0439.jpg",
+      "text": "Rimantadina"
+    },
+    {
+      "filename": "synth_train_0440.jpg",
+      "text": "Immunoglobulin igg4, anti-(human cd47) (human monoclonal srf231 .gamma.4-chain), disulfide with human monoclonal srf231 .kappa.-chain, dimer"
+    },
+    {
+      "filename": "synth_train_0441.jpg",
+      "text": "Taspoglutidum"
+    },
+    {
+      "filename": "synth_train_0442.jpg",
+      "text": "Raspberry"
+    },
+    {
+      "filename": "synth_train_0443.jpg",
+      "text": "2-Amino-4-methylvaleric acid"
+    },
+    {
+      "filename": "synth_train_0444.jpg",
+      "text": "Phosphoribosyl ATP"
+    },
+    {
+      "filename": "synth_train_0445.jpg",
+      "text": "Methazolamidum"
+    },
+    {
+      "filename": "synth_train_0446.jpg",
+      "text": "POLY-L-LACTIC ACID"
+    },
+    {
+      "filename": "synth_train_0447.jpg",
+      "text": "Gallium Ga68-labeled PSMA-11"
+    },
+    {
+      "filename": "synth_train_0448.jpg",
+      "text": "(6R,7R)-7-{2-(2-Amino-thiazol-4-yl)-2-[(Z)-hydroxyimino]-acetylamino}-8-oxo-3-vinyl-5-thia-1-aza-bicyclo[4.2.0]oct-2-ene-2-carboxylic acid"
+    },
+    {
+      "filename": "synth_train_0449.jpg",
+      "text": "thiamine(1+)"
+    },
+    {
+      "filename": "synth_train_0450.jpg",
+      "text": "Reposal"
+    },
+    {
+      "filename": "synth_train_0451.jpg",
+      "text": "4-(2-((4-Methyl-6-phenyl-3-pyridazinyl)amino)ethyl)morpholine"
+    },
+    {
+      "filename": "synth_train_0452.jpg",
+      "text": "CCTH-methylpropionamide"
+    },
+    {
+      "filename": "synth_train_0453.jpg",
+      "text": "7-methylguanosine 5'-phosphate"
+    },
+    {
+      "filename": "synth_train_0454.jpg",
+      "text": "Molybdenum (as sodium)"
+    },
+    {
+      "filename": "synth_train_0455.jpg",
+      "text": "Eglumetad"
+    },
+    {
+      "filename": "synth_train_0456.jpg",
+      "text": "Ethynyl estradiol"
+    },
+    {
+      "filename": "synth_train_0457.jpg",
+      "text": "Aminofenazone"
+    },
+    {
+      "filename": "synth_train_0458.jpg",
+      "text": "Benzodiazepine"
+    },
+    {
+      "filename": "synth_train_0459.jpg",
+      "text": "2-(3,5-dichloro-1-oxido-4-pyridinyl)-1-(7-(difluoromethoxy)-2',3',5',6'-tetrahydro-1',1'-dioxidospiro(1,3-benzodioxole-2,4'-(4h)thiopyran)-4-yl)ethanone"
+    },
+    {
+      "filename": "synth_train_0460.jpg",
+      "text": "Calciumcarbonat"
+    },
+    {
+      "filename": "synth_train_0461.jpg",
+      "text": "(2R)-N-HYDROXY-2-[(3S)-3-METHYL-3-{4-[(2-METHYLQUINOLIN-4-YL)METHOXY]PHENYL}-2-OXOPYRROLIDIN-1-YL]PROPANAMIDE"
+    },
+    {
+      "filename": "synth_train_0462.jpg",
+      "text": "sodium L-ascorbate"
+    },
+    {
+      "filename": "synth_train_0463.jpg",
+      "text": "Nitrous acid, ethyl ester"
+    },
+    {
+      "filename": "synth_train_0464.jpg",
+      "text": "Methyl dopa"
+    },
+    {
+      "filename": "synth_train_0465.jpg",
+      "text": "Ecozin"
+    },
+    {
+      "filename": "synth_train_0466.jpg",
+      "text": "N-Ac-Met"
+    },
+    {
+      "filename": "synth_train_0467.jpg",
+      "text": "Ergotaminum"
+    },
+    {
+      "filename": "synth_train_0468.jpg",
+      "text": "CR665"
+    },
+    {
+      "filename": "synth_train_0469.jpg",
+      "text": "Methanthelinium"
+    },
+    {
+      "filename": "synth_train_0470.jpg",
+      "text": "MeCbl"
+    },
+    {
+      "filename": "synth_train_0471.jpg",
+      "text": "Sorbitan, monostearate"
+    },
+    {
+      "filename": "synth_train_0472.jpg",
+      "text": "Sodium aluminosilicate"
+    },
+    {
+      "filename": "synth_train_0473.jpg",
+      "text": "Eleutherococcus Senticosus Rhizome/root"
+    },
+    {
+      "filename": "synth_train_0474.jpg",
+      "text": "Oleoyl monoethanolamide"
+    },
+    {
+      "filename": "synth_train_0475.jpg",
+      "text": "Perhexilinum"
+    },
+    {
+      "filename": "synth_train_0476.jpg",
+      "text": "pizotifeno"
+    },
+    {
+      "filename": "synth_train_0477.jpg",
+      "text": "3-[(2,4-Dichlorobenzoyl)(Isopropyl)Amino]-5-Phenylthiophene-2-Carboxylic Acid"
+    },
+    {
+      "filename": "synth_train_0478.jpg",
+      "text": "Raubasine"
+    },
+    {
+      "filename": "synth_train_0479.jpg",
+      "text": "Elmiric acid"
+    },
+    {
+      "filename": "synth_train_0480.jpg",
+      "text": "Risvodetinib"
+    },
+    {
+      "filename": "synth_train_0481.jpg",
+      "text": "4,6-Dideoxy-4-{[(1S,5R,6S)-3-formyl-5,6-dihydroxy-4-oxo-2-cyclohexen-1-yl]amino}-\u03b1-D-xylo-hex-5-enopyranose"
+    },
+    {
+      "filename": "synth_train_0482.jpg",
+      "text": "Zuclopentixol"
+    },
+    {
+      "filename": "synth_train_0483.jpg",
+      "text": "Timirdine"
+    },
+    {
+      "filename": "synth_train_0484.jpg",
+      "text": "Bifidobacterium longum whole"
+    },
+    {
+      "filename": "synth_train_0485.jpg",
+      "text": "(1S,2R,3S,4R,5R)-2,3,4-trihydroxy-N-octyl-6-oxa-8-azabicyclo[3.2.1]octane-8-carbothioamide"
+    },
+    {
+      "filename": "synth_train_0486.jpg",
+      "text": "2''-O-[N-(3-(aminopropyl)2-aminoethyl]paromomycin"
+    },
+    {
+      "filename": "synth_train_0487.jpg",
+      "text": "(S)-2-Pyrrolidinecarboxylic acid"
+    },
+    {
+      "filename": "synth_train_0488.jpg",
+      "text": "Recombinant factor IX"
+    },
+    {
+      "filename": "synth_train_0489.jpg",
+      "text": "Imidazoli salicylas"
+    },
+    {
+      "filename": "synth_train_0490.jpg",
+      "text": "3-sulfinoalanine"
+    },
+    {
+      "filename": "synth_train_0491.jpg",
+      "text": "Peptide-drug conjugate combining [(Tyr3,Cys8) octreotate amide] and N2'-deacetyl-N2'-(3-mercapto-1-oxopropyl) maytansine"
+    },
+    {
+      "filename": "synth_train_0492.jpg",
+      "text": "Anhydrous enol-oxaloacetate"
+    },
+    {
+      "filename": "synth_train_0493.jpg",
+      "text": "Zifibancimig"
+    },
+    {
+      "filename": "synth_train_0494.jpg",
+      "text": "Vesatolimod"
+    },
+    {
+      "filename": "synth_train_0495.jpg",
+      "text": "4-aminosalicylate"
+    },
+    {
+      "filename": "synth_train_0496.jpg",
+      "text": "(2E)-3-(1H-imidazol-4-yl)acrylic acid"
+    },
+    {
+      "filename": "synth_train_0497.jpg",
+      "text": "chlorure mercurique"
+    },
+    {
+      "filename": "synth_train_0498.jpg",
+      "text": "Benperidol"
+    },
+    {
+      "filename": "synth_train_0499.jpg",
+      "text": "Bordetella pertussis toxoid antigen (formaldehyde, glutaraldehyde inactivated)"
+    }
+  ],
+  "metadata": {
+    "split": "train"
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "prescription_id": "5079d6f5",
+  "source_image": "5079d6f5.jpg",
+  "pipeline_status": "full_pipeline",
+  "detection_method": "opencv_fallback + vision_llm (gemini-2.5-flash)",
+  "detections": [
+    {
+      "bbox": [
+        0,
+        0,
+        1024,
+        1024
+      ],
+      "class": "text_line",
+      "confidence": 1.0,
+      "crop_path": "D:\\copy2\\1EDI SEM 4\\SCare\\ScriptCare\\results\\crops\\5079d6f5_crop_000_line.jpg"
+    }
+  ],
+  "recognized_text": [
+    {
+      "region_id": "full_image",
+      "class": "full_image",
+      "text": "\u0d21\u0d4b. \u0d05\u0d16\u0d3f\u0d7d \u0d28\u0d3e\u0d30\u0d3e\u0d2f\u0d23\u0d7b MBBS (Govt. Medical College, Thrissur) M.D. Pediatrics (JIPMER) CHC, Nanniyode \u0d12.\u0d2a\u0d3f. \u0d38\u0d2e\u0d2f\u0d02: 9.00 to 1.00 \u0d35\u0d48\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d47\u0d30\u0d02: 3.30 to 7.30 Reg No. 52947 Ph: 8086993168 Date: 20-11-2022 Name: ASHIKA Weight: 13.25 kg Age/Gender: 4 YR / F Clinical Description URTI RR - 22 / min Re-ok ACE Advice SYP CALPOL (250/5) 4 ML Q6H x 3 d SYP ORLCON 3 ML TDS x 5 d SYP LEVOUIN 3 ML TDS x 5 d SYP MEFTAL-P (100/5) 3 ML SOS (\u0d2a\u0d28\u0d3f/\u0d35\u0d47\u0d26\u0d28\u0d15\u0d4d\u0d15\u0d4d) \u0d05\u0d1f\u0d41\u0d24\u0d4d\u0d24 \u0d2c\u0d41\u0d27\u0d28\u0d3e\u0d34\u0d4d\u0d1a \u0d30\u0d3e\u0d35\u0d3f\u0d32\u0d46 9.00 \u0d2e\u0d23\u0d3f\u0d15\u0d4d\u0d15\u0d4d \u0d12\u0d30\u0d41 \u0d2a\u0d4d\u0d30\u0d3e\u0d35\u0d36\u0d4d\u0d2f\u0d02 \u0d15\u0d3e\u0d23\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d15",
+      "confidence": 1.0,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "medications": [
+    {
+      "drug": {
+        "name": "CALPOL",
+        "confidence": 0.96
+      },
+      "dosage": {
+        "amount": "4",
+        "unit": "ml",
+        "confidence": 0.96
+      },
+      "frequency": {
+        "value": "Q6H",
+        "expanded": "Q6H",
+        "confidence": 0.96
+      },
+      "duration": {
+        "value": "3 days",
+        "unit": "",
+        "confidence": 0.96
+      },
+      "intake_instruction": "Take CALPOL 4ml Q6H for 3 days",
+      "alternatives": [],
+      "drug_validation": {
+        "valid": true,
+        "match_type": "exact",
+        "marked_unavailable": false
+      },
+      "purpose": "",
+      "suggestion_note": ""
+    },
+    {
+      "drug": {
+        "name": "ORLCON",
+        "confidence": 0.96
+      },
+      "dosage": {
+        "amount": "3",
+        "unit": "ml",
+        "confidence": 0.96
+      },
+      "frequency": {
+        "value": "TDS",
+        "expanded": "TDS",
+        "confidence": 0.96
+      },
+      "duration": {
+        "value": "5 days",
+        "unit": "",
+        "confidence": 0.96
+      },
+      "intake_instruction": "Take ORLCON 3ml TDS for 5 days",
+      "alternatives": [
+        {
+          "name": "boron",
+          "similarity": 0.727,
+          "type": "name_similarity"
+        },
+        {
+          "name": "tolcapon",
+          "similarity": 0.714,
+          "type": "name_similarity"
+        },
+        {
+          "name": "orziloben",
+          "similarity": 0.667,
+          "type": "name_similarity"
+        }
+      ],
+      "drug_validation": {
+        "valid": false,
+        "match_type": "none",
+        "marked_unavailable": false
+      },
+      "purpose": "",
+      "suggestion_note": "Original prescription medicine kept as-is. Alternatives are suggestions only."
+    },
+    {
+      "drug": {
+        "name": "LEVOUIN",
+        "confidence": 0.96
+      },
+      "dosage": {
+        "amount": "3",
+        "unit": "ml",
+        "confidence": 0.96
+      },
+      "frequency": {
+        "value": "TDS",
+        "expanded": "TDS",
+        "confidence": 0.96
+      },
+      "duration": {
+        "value": "5 days",
+        "unit": "",
+        "confidence": 0.96
+      },
+      "intake_instruction": "Take LEVOUIN 3ml TDS for 5 days",
+      "alternatives": [],
+      "drug_validation": {
+        "valid": true,
+        "match_type": "fuzzy",
+        "marked_unavailable": false
+      },
+      "purpose": "",
+      "suggestion_note": ""
+    },
+    {
+      "drug": {
+        "name": "MEFTAL-P",
+        "confidence": 0.96
+      },
+      "dosage": {
+        "amount": "3",
+        "unit": "ml",
+        "confidence": 0.96
+      },
+      "frequency": {
+        "value": "SOS",
+        "expanded": "SOS",
+        "confidence": 0.96
+      },
+      "duration": {
+        "value": "",
+        "unit": "",
+        "confidence": 0.96
+      },
+      "intake_instruction": "Take MEFTAL-P 3ml SOS for",
+      "alternatives": [],
+      "drug_validation": {
+        "valid": true,
+        "match_type": "exact",
+        "marked_unavailable": false
+      },
+      "purpose": "",
+      "suggestion_note": ""
+    }
+  ],
+  "patient_name": "ASHIKA",
+  "condition_guess": ""
+}

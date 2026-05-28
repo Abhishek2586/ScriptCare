@@ -1,0 +1,36 @@
+{
+  "prescription_id": "8ef7d588",
+  "source_image": "8ef7d588.jpeg",
+  "pipeline_status": "full_pipeline",
+  "detection_method": "opencv_fallback",
+  "detections": [
+    {
+      "bbox": [
+        0,
+        0,
+        1024,
+        1024
+      ],
+      "class": "text_line",
+      "confidence": 1.0,
+      "crop_path": "D:\\copy2\\1EDI SEM 4\\SCare\\ScriptCare\\results\\crops\\8ef7d588_crop_000_line.jpg"
+    }
+  ],
+  "recognized_text": [
+    {
+      "region_id": "8ef7d588_crop_000_line",
+      "class": "text_line",
+      "text": "1 1",
+      "confidence": 1.0,
+      "bbox": [
+        0,
+        0,
+        1024,
+        1024
+      ]
+    }
+  ],
+  "medications": [],
+  "patient_name": null,
+  "condition_guess": ""
+}

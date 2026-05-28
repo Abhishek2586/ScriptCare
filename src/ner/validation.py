@@ -12,8 +12,7 @@ import re
 from difflib import get_close_matches
 from difflib import SequenceMatcher
 try:
-    # Optional: faster/better fuzzy matching if available.
-    from fuzzywuzzy import process  # type: ignore
+    from rapidfuzz import process, fuzz  # type: ignore
 except Exception:  # pragma: no cover
     process = None  # type: ignore
 import pickle
@@ -83,27 +82,23 @@ class DrugValidator:
     
     def load_drug_data(self):
         """Load drug data from various sources"""
-        # Load from existing CSV files
+        # Check if database is already populated
+        cursor = self.conn.cursor()
+        cursor.execute("SELECT COUNT(*) FROM drugs")
+        count = cursor.fetchone()[0]
+        if count > 0:
+            print(f"Database already populated with {count} drugs. Skipping CSV loading.")
+            self.build_lookup_tables()
+            return
+
+        # Load from existing CSV files (Only keep all_india_drug_bank which has real commercial names)
         csv_files = [
-            str(self.data_root / "raw" / "drug_reference_db.csv"),
-            str(self.data_root / "raw" / "drugbank" / "drugbank_vocabulary.csv"),
-            str(self.data_root / "raw" / "drugbank" / "drug_names.csv"),
             str(self.data_root / "raw" / "all_india_drug_bank.csv"),
         ]
         
         for csv_file in csv_files:
             if Path(csv_file).exists():
                 self.load_from_csv(csv_file)
-        
-        # Load JSON drug lists
-        json_files = [
-            str(self.data_root / "raw" / "drug_names_all.json"),
-            str(self.data_root / "raw" / "drugbank" / "drug_names_list.json"),
-        ]
-        
-        for json_file in json_files:
-            if Path(json_file).exists():
-                self.load_from_json(json_file)
         
         # Build in-memory lookup
         self.build_lookup_tables()
@@ -113,19 +108,20 @@ class DrugValidator:
     def load_from_csv(self, csv_file: str):
         """Load drug data from CSV file"""
         try:
-            df = pd.read_csv(csv_file)
-            cursor = self.conn.cursor()
+            df = pd.read_csv(csv_file, low_memory=False)
             
-            for _, row in df.iterrows():
+            for row in df.itertuples(index=False):
+                row_dict = row._asdict()
+                
                 # Try different column names
                 name = None
                 for col in ['drug_name', 'name', 'generic_name', 'Drug Name']:
-                    if col in row and pd.notna(row[col]):
-                        name = str(row[col]).strip()
+                    if col in row_dict and pd.notna(row_dict[col]):
+                        name = str(row_dict[col]).strip()
                         break
                 
                 if name:
-                    self.insert_drug(name, row, csv_file)
+                    self.insert_drug(name, row_dict, csv_file)
             
             self.conn.commit()
             print(f"Loaded drugs from {csv_file}")
@@ -294,12 +290,14 @@ class DrugValidator:
 
         candidates = list(self.drug_names)
         if process is not None:
-            # fuzzywuzzy returns scores in [0,100]
-            matches = process.extract(drug_name, candidates, limit=limit)
-            return [(match, score / 100.0) for match, score in matches if score >= 60]
+            # rapidfuzz returns a list of tuples: (match, score, index)
+            matches = process.extract(drug_name, candidates, limit=limit, scorer=fuzz.QRatio)
+            return [(match[0], match[1] / 100.0) for match in matches if match[1] >= 60]
 
-        # Fallback: difflib similarity in [0,1]
-        scored = [(cand, SequenceMatcher(None, drug_name, cand).ratio()) for cand in candidates]
+        # Fallback: difflib similarity in [0,1], heavily filtered to prevent freezes
+        query_len = len(drug_name)
+        filtered = [c for c in candidates if abs(len(c) - query_len) <= 3 and c and drug_name and c[0] == drug_name[0]]
+        scored = [(cand, SequenceMatcher(None, drug_name, cand).ratio()) for cand in filtered]
         scored.sort(key=lambda x: x[1], reverse=True)
         return [(match, score) for match, score in scored[:limit] if score >= 0.6]
     
