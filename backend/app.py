@@ -521,26 +521,23 @@ def run_full_pipeline(image_path: Path, report_id: str) -> Dict[str, Any]:
             logger.info("[pipeline] YOLO returned no drug lines, falling back to OpenCV line segmentation")
             return segment_lines_opencv(processed_path, report_id), "opencv_fallback"
 
-    with concurrent.futures.ThreadPoolExecutor(max_workers=2) as executor:
-        vision_future = executor.submit(_run_vision)
-        detection_future = executor.submit(_run_detection)
+    # Run sequentially to avoid gRPC threading segfaults on Render
+    try:
+        vision_result = _run_vision()
+        if vision_result and "_error" in vision_result:
+            raise HTTPException(status_code=429, detail=f"GEMINI_QUOTA_EXCEEDED: {vision_result['_msg']}")
+    except HTTPException:
+        raise
+    except Exception as e:
+        logger.error(f"[pipeline] Vision LLM failed: {e}")
+        vision_result = None
 
-        try:
-            vision_result = vision_future.result(timeout=60)
-            if vision_result and "_error" in vision_result:
-                raise HTTPException(status_code=429, detail=f"GEMINI_QUOTA_EXCEEDED: {vision_result['_msg']}")
-        except HTTPException:
-            raise
-        except Exception as e:
-            logger.error(f"[pipeline] Vision LLM thread failed: {e}")
-            vision_result = None
-
-        try:
-            detections, detection_method = detection_future.result(timeout=30)
-        except Exception as e:
-            logger.error(f"[pipeline] Detection thread failed: {e}")
-            detections = []
-            detection_method = "failed"
+    try:
+        detections, detection_method = _run_detection()
+    except Exception as e:
+        logger.error(f"[pipeline] Detection failed: {e}")
+        detections = []
+        detection_method = "failed"
 
     # If Vision LLM succeeded, bypass TrOCR and Text LLM (FAST PATH)
     if vision_result and vision_result.get("medications"):
@@ -578,13 +575,11 @@ def run_full_pipeline(image_path: Path, report_id: str) -> Dict[str, Any]:
             }
         return None
 
-    # Run TrOCR models in parallel for 4x speedup
-    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as crop_executor:
-        futures = [crop_executor.submit(_process_crop, det) for det in detections]
-        for future in concurrent.futures.as_completed(futures):
-            res = future.result()
-            if res:
-                recognized_text.append(res)
+    # Run sequentially for 512MB memory constraint
+    for det in detections:
+        res = _process_crop(det)
+        if res:
+            recognized_text.append(res)
 
     # NER (Fallback if Vision fails)
     htr_output = {

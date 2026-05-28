@@ -75,12 +75,8 @@ Include EVERY Tab./Cap./Syp./Inj. line. Use full drug names, not abbreviations. 
 
         try:
             pil_img = Image.open(image_path).convert("RGB")
-            # Downscale large images for faster upload (Gemini handles 1024px fine)
-            max_dim = 1280
-            if max(pil_img.size) > max_dim:
-                ratio = max_dim / max(pil_img.size)
-                new_size = (int(pil_img.size[0] * ratio), int(pil_img.size[1] * ratio))
-                pil_img = pil_img.resize(new_size, Image.LANCZOS)
+            # Use thumbnail to downscale in-place (much more memory-efficient than resize)
+            pil_img.thumbnail((1280, 1280))
             buf = io.BytesIO()
             pil_img.save(buf, format="JPEG", quality=70)  # Lower quality = faster upload
             img_bytes = buf.getvalue()
