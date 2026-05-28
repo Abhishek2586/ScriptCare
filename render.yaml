@@ -4,7 +4,6 @@
 # https://render.com/docs/blueprint-spec
 # ============================================================
 
-name: scriptcare
 services:
   # ── Backend (FastAPI + Python ML Pipeline) ──────────────────
   - type: web
@@ -36,7 +35,6 @@ services:
   - type: web
     name: scriptcare-frontend
     runtime: static
-    region: oregon
     plan: free
     buildCommand: cd frontend && npm install && npm run build
     staticPublishPath: frontend/dist
