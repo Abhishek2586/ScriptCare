@@ -7,7 +7,12 @@ import re
 import json
 from typing import List, Dict, Any, Optional
 from pathlib import Path
-import pandas as pd
+try:
+    import pandas as pd
+    HAS_PANDAS = True
+except ImportError:
+    HAS_PANDAS = False
+
 
 class OfflineNERFallback:
     """Fallback NER system that works without downloading external models"""
@@ -77,10 +82,19 @@ class OfflineNERFallback:
         for csv_file in csv_files:
             if Path(csv_file).exists():
                 try:
-                    df = pd.read_csv(csv_file)
-                    for col in ['drug_name', 'name', 'generic_name']:
-                        if col in df.columns:
-                            self.drug_names.update(df[col].dropna().astype(str).str.lower().tolist())
+                    if HAS_PANDAS:
+                        df = pd.read_csv(csv_file)
+                        for col in ['drug_name', 'name', 'generic_name']:
+                            if col in df.columns:
+                                self.drug_names.update(df[col].dropna().astype(str).str.lower().tolist())
+                    else:
+                        import csv
+                        with open(csv_file, 'r', encoding='utf-8') as f:
+                            reader = csv.DictReader(f)
+                            for row in reader:
+                                for col in ['drug_name', 'name', 'generic_name']:
+                                    if col in row and row[col]:
+                                        self.drug_names.add(str(row[col]).strip().lower())
                 except Exception as e:
                     print(f"Could not load {csv_file}: {e}")
     

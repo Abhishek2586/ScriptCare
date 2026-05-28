@@ -5,7 +5,12 @@ Validates extracted drug names against authoritative databases and provides corr
 
 import sqlite3
 import json
-import pandas as pd
+try:
+    import pandas as pd
+    HAS_PANDAS = True
+except ImportError:
+    HAS_PANDAS = False
+
 from typing import List, Dict, Tuple, Optional, Any
 from pathlib import Path
 import re
@@ -108,6 +113,43 @@ class DrugValidator:
     def load_from_csv(self, csv_file: str):
         """Load drug data from CSV file"""
         try:
+            if not HAS_PANDAS:
+                import csv
+                with open(csv_file, 'r', encoding='utf-8') as f:
+                    reader = csv.DictReader(f)
+                    for row_dict in reader:
+                        try:
+                            # 1. Active Ingredient(s)
+                            if 'ActiveIngredient' in row_dict and row_dict['ActiveIngredient']:
+                                ingredients = [i.strip() for i in row_dict['ActiveIngredient'].split(';')]
+                                for ingredient in ingredients:
+                                    if ingredient and len(ingredient) > 2:
+                                        self.drug_names.add(ingredient)
+                                        # Basic info
+                                        if ingredient not in self.drug_info:
+                                            self.drug_info[ingredient] = {
+                                                'type': 'ingredient',
+                                                'class': row_dict.get('EPC', ''),
+                                                'routes': row_dict.get('Route', ''),
+                                            }
+                            
+                            # 2. Brand Name
+                            if 'ProprietaryName' in row_dict and row_dict['ProprietaryName']:
+                                brand_name = str(row_dict['ProprietaryName']).strip().upper()
+                                if brand_name and len(brand_name) > 2:
+                                    self.drug_names.add(brand_name)
+                                    if brand_name not in self.drug_info:
+                                        self.drug_info[brand_name] = {
+                                            'type': 'brand',
+                                            'ingredient': row_dict.get('ActiveIngredient', ''),
+                                            'class': row_dict.get('EPC', '')
+                                        }
+                        except Exception:
+                            continue
+                
+                self.drug_names = {d for d in self.drug_names if isinstance(d, str)}
+                return True
+
             df = pd.read_csv(csv_file, low_memory=False)
             
             for row in df.itertuples(index=False):

@@ -7,7 +7,12 @@ import re
 import json
 from typing import List, Dict, Tuple, Any, Optional
 from pathlib import Path
-import pandas as pd
+try:
+    import pandas as pd
+    HAS_PANDAS = True
+except ImportError:
+    HAS_PANDAS = False
+
 
 class RuleBasedExtractor:
     """Rule-based extraction of medical entities from prescriptions"""
@@ -94,12 +99,21 @@ class RuleBasedExtractor:
         """Load drug names from database"""
         try:
             if Path(self.drug_database_path).exists():
-                df = pd.read_csv(self.drug_database_path)
-                # Extract drug names from various columns
-                for col in ['drug_name', 'name', 'generic_name']:
-                    if col in df.columns:
-                        self.drug_names.update(df[col].dropna().astype(str).str.lower().tolist())
-                
+                if HAS_PANDAS:
+                    df = pd.read_csv(self.drug_database_path)
+                    # Extract drug names from various columns
+                    for col in ['drug_name', 'name', 'generic_name']:
+                        if col in df.columns:
+                            self.drug_names.update(df[col].dropna().astype(str).str.lower().tolist())
+                else:
+                    import csv
+                    with open(self.drug_database_path, 'r', encoding='utf-8') as f:
+                        reader = csv.DictReader(f)
+                        for row in reader:
+                            for col in ['drug_name', 'name', 'generic_name']:
+                                if col in row and row[col]:
+                                    self.drug_names.add(str(row[col]).strip().lower())
+
                 print(f"Loaded {len(self.drug_names)} drug names from database")
             else:
                 print(f"Drug database not found at {self.drug_database_path}")
