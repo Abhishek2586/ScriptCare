@@ -9,11 +9,12 @@ services:
       - "8000:8000"
     volumes:
       - ./data:/app/data
-      - ./results:/app/results
       - ./models:/app/models
-      - scriptcare-db:/app/results # SQLite database is typically stored here based on app.py configuration
+      - scriptcare-db:/app/results
     environment:
-      - SCRIPTCARE_JWT_SECRET=${SCRIPTCARE_JWT_SECRET:-super-secret-key-change-in-production}
+      SCRIPTCARE_JWT_SECRET: ${SCRIPTCARE_JWT_SECRET:?Set SCRIPTCARE_JWT_SECRET in the root .env file}
+      SCRIPTCARE_CORS_ORIGINS: ${SCRIPTCARE_CORS_ORIGINS:-http://localhost:5173,http://localhost}
+      SCRIPTCARE_DATABASE_PATH: /app/results/prescriptions.db
     restart: unless-stopped
 
   frontend:

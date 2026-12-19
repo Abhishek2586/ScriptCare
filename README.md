@@ -100,7 +100,6 @@ ScriptCare/
 │   ├── auth.py                 # JWT authentication
 │   ├── crud.py                 # Database operations
 │   ├── database.py             # SQLAlchemy setup
-│   ├── prescriptions.db        # SQLite database (included)
 │   ├── bot_responses.py        # WhatsApp bot response builder
 │   └── whatsapp_bot.py         # Twilio WhatsApp webhook
 │
@@ -130,9 +129,8 @@ ScriptCare/
 │   └── synthetic/              # Synthetic data
 │
 ├── models/                     # YOLO model weights (place best.pt here)
-├── results/                    # Runtime outputs (uploads, crops, reports)
+├── results/                    # Runtime outputs (not committed)
 │
-├── .env                        # Environment variables (API keys)
 ├── .env.example                # Template for .env
 ├── requirements.txt            # Python dependencies
 ├── render.yaml                 # Render deployment blueprint
@@ -194,8 +192,6 @@ npm install
 cd ..
 ```
 
-> **Note:** `node_modules` is included in this repo for completeness, but you may need to run `npm install` on a different OS since native binaries are platform-specific.
-
 ### 5. Run the Application
 
 **Windows (one-click):**
@@ -227,6 +223,12 @@ cd frontend && npm run dev
 Create a `.env` file in the project root (copy from `.env.example`):
 
 ```env
+# Required: generate with python -c "import secrets; print(secrets.token_urlsafe(48))"
+SCRIPTCARE_JWT_SECRET=your_generated_random_secret
+
+# Browser origins permitted to call the API
+SCRIPTCARE_CORS_ORIGINS=http://localhost:5173,http://localhost
+
 # LLM Enrichment (NVIDIA / FastRouter — for Llama-3 via Claude)
 NVIDIA_API_KEY="your_nvidia_api_key_here"
 FASTROUTER_API_KEY="your_fastrouter_api_key_here"
@@ -241,6 +243,7 @@ TWILIO_WHATSAPP_FROM=whatsapp:+14155238886
 ```
 
 > The system degrades gracefully — it will still work without API keys, falling back to offline NER.
+> User-provided Gemini keys are not accepted by the shared server; configure `GEMINI_API_KEY` only in the server's environment.
 
 ---
 

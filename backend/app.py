@@ -87,9 +87,6 @@ class UserCreate(BaseModel):
     username: str
     password: str
 
-class GeminiKeyRequest(BaseModel):
-    api_key: str
-
 # ── Project roots ──────────────────────────────────────────────────────────────
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 SRC_ROOT     = PROJECT_ROOT / "src"
@@ -776,9 +773,17 @@ def _build_pdf(report_id: str, result: Dict[str, Any]) -> Path:
 
 # ── FastAPI app ────────────────────────────────────────────────────────────────
 app = FastAPI(title="ScriptCare API", version="2.0.0")
+allowed_origins = [
+    origin.strip()
+    for origin in os.environ.get(
+        "SCRIPTCARE_CORS_ORIGINS",
+        "http://localhost:5173,http://localhost",
+    ).split(",")
+    if origin.strip()
+]
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=allowed_origins,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -814,33 +819,6 @@ def login_for_access_token(form_data: OAuth2PasswordRequestForm = Depends(), db:
         data={"sub": user.username}, expires_delta=access_token_expires
     )
     return {"access_token": access_token, "token_type": "bearer"}
-
-
-@app.post("/api/gemini/validate")
-def validate_gemini_key(req: GeminiKeyRequest):
-    key = req.api_key.strip()
-    if not key:
-        raise HTTPException(status_code=400, detail="API Key is empty")
-    
-    try:
-        import google.generativeai as genai
-        genai.configure(api_key=key)
-        
-        # Test the key by listing models
-        models = [m.name for m in genai.list_models() if 'generateContent' in m.supported_generation_methods]
-        if not models:
-            raise HTTPException(status_code=400, detail="No models accessible with this key")
-        
-        # Apply the key globally for this process
-        os.environ["GEMINI_API_KEY"] = key
-        
-        # Force the VisionExtractor to re-initialize on the next request with the new key
-        global _vision_extractor
-        _vision_extractor = None
-        
-        return {"status": "success", "message": "API key configured successfully!"}
-    except Exception as e:
-        raise HTTPException(status_code=400, detail=f"Invalid API Key: {str(e)}")
 
 
 @app.post("/api/analyze")

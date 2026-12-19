@@ -10,10 +10,11 @@ This guide provides instructions on how to deploy the ScriptCare application usi
 ## Deployment Steps
 
 1. **Environment Configuration**:
-   Ensure you have your JWT secret configured. The `docker-compose.yml` uses an environment variable. If you don't provide one, it will fall back to a default value for testing. You can create a `.env` file in the root directory:
+   Copy `.env.example` to `.env`, then set a unique JWT secret and any API keys you need. Do not commit `.env`. Generate a JWT secret, for example, with `python -c "import secrets; print(secrets.token_urlsafe(48))"`. Docker Compose refuses to start the backend without `SCRIPTCARE_JWT_SECRET`.
    ```env
-   SCRIPTCARE_JWT_SECRET=your-secure-random-string-here
+   SCRIPTCARE_JWT_SECRET=your-generated-random-secret
    ```
+   Set `SCRIPTCARE_CORS_ORIGINS` to the comma-separated browser origins that should access the API. The Render blueprint generates a JWT secret and allows its configured frontend origin.
 
 2. **Start the Application**:
    - **On Windows**: Double-click the `start_docker.bat` script, or run it from the command line:
@@ -46,9 +47,9 @@ This guide provides instructions on how to deploy the ScriptCare application usi
    ```
 
 ## Storage Volumes
-The `docker-compose.yml` mounts several local directories into the backend container to persist data:
+The `docker-compose.yml` mounts the data and model directories and a named volume for runtime data:
 - `./data` -> `/app/data` (Datasets and raw data)
-- `./results` -> `/app/results` (Database files, generated reports, and crops)
+- `scriptcare-db` -> `/app/results` (SQLite database, uploads, generated reports, and crops)
 - `./models` -> `/app/models` (YOLO and TrOCR weights)
 
-*Note: Ensure these directories exist and the container has permission to read/write them.*
+*Note: The SQLite database is created on first startup and stored in the named volume. Uploads and generated reports are runtime data and are intentionally excluded from Git.*

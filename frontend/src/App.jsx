@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useEffect } from 'react'
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom'
 import { isAuthenticated } from './api'
 import Login from './pages/Login'
@@ -8,7 +8,6 @@ import Home from './pages/Home'
 import History from './pages/History'
 import About from './pages/About'
 import Profile from './pages/Profile'
-import GeminiKeyManager from './components/GeminiKeyManager'
 
 /**
  * ProtectedRoute — redirects to /login if user is not authenticated.
@@ -21,9 +20,12 @@ function ProtectedRoute({ children }) {
 }
 
 function App() {
+  useEffect(() => {
+    localStorage.removeItem('gemini_api_key')
+  }, [])
+
   return (
     <Router>
-      <GeminiKeyManager />
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/login" element={<Login />} />

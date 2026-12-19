@@ -7,6 +7,7 @@ Switch to PostgreSQL later by just changing DATABASE_URL.
 from __future__ import annotations
 
 import json
+import os
 from datetime import datetime
 from pathlib import Path
 
@@ -16,7 +17,12 @@ from sqlalchemy import (
 from sqlalchemy.orm import DeclarativeBase, sessionmaker
 
 # ── DB file lives next to this file ───────────────────────────────────────────
-DB_PATH    = Path(__file__).parent / "prescriptions.db"
+DB_PATH = Path(
+    os.environ.get(
+        "SCRIPTCARE_DATABASE_PATH",
+        str(Path(__file__).parent / "prescriptions.db"),
+    )
+)
 DATABASE_URL = f"sqlite:///{DB_PATH}"
 
 engine = create_engine(

@@ -16,6 +16,10 @@ services:
     envVars:
       - key: PYTHON_VERSION
         value: "3.11.9"
+      - key: SCRIPTCARE_JWT_SECRET
+        generateValue: true
+      - key: SCRIPTCARE_CORS_ORIGINS
+        value: "https://scriptcare-frontend.onrender.com"
       - key: NVIDIA_API_KEY
         sync: false  # Set manually in Render dashboard
       - key: FASTROUTER_API_KEY

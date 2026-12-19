@@ -16,8 +16,11 @@ from .crud import get_user_by_username
 
 import os
 
-# Secret key to encode and decode JWT tokens — load from environment in production
-SECRET_KEY = os.environ.get("SCRIPTCARE_JWT_SECRET", "super_secret_scriptcare_key_change_me_in_production")
+# Secret key to encode and decode JWT tokens.
+SECRET_KEY = os.environ.get("SCRIPTCARE_JWT_SECRET", "").strip()
+if not SECRET_KEY:
+    raise RuntimeError("SCRIPTCARE_JWT_SECRET must be set to start the API")
+
 ALGORITHM = "HS256"
 ACCESS_TOKEN_EXPIRE_MINUTES = 60 * 24 * 7  # 7 days
 
